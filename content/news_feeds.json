@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-11-29T17:50:12Z",
+ "fetched_at": "2026-11-30T22:32:46Z",
  "sources": [
   {
    "name": "Skilled Nursing News",
@@ -37,15 +37,57 @@
    "name": "U.S. Department of Justice",
    "url": "https://www.justice.gov/news/rss?type=press_release",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": "",
    "group": "regulatory"
   }
  ],
  "items": [
   {
+   "title": "Voices: Ben Zirman, SVP of Operations, Lumina Care",
+   "link": "https://skillednursingnews.com/2026/11/voices-ben-zirman-svp-of-operations-lumina-care/",
+   "source": "Skilled Nursing News",
+   "group": "industry",
+   "published": "2026-11-30T22:06:03Z"
+  },
+  {
+   "title": "Optima Living, Silverado Explore Brain Health Beyond Memory Care",
+   "link": "https://seniorhousingnews.com/2026/11/30/optima-living-silverado-explore-brain-health-beyond-memory-care/",
+   "source": "Senior Housing News",
+   "group": "industry",
+   "published": "2026-11-30T20:21:04Z"
+  },
+  {
+   "title": "Home Health Referral Acceptance Rises As Patient Acuity Increases",
+   "link": "https://homehealthcarenews.com/2026/11/home-health-referral-acceptance-rises-as-patient-acuity-increases/",
+   "source": "Home Health Care News",
+   "group": "industry",
+   "published": "2026-11-30T21:59:46Z"
+  },
+  {
    "title": "Centers Health Care Co-Founder Sells Two Nursing Home Properties for $177.5M",
    "link": "https://skillednursingnews.com/2026/11/centers-health-care-co-founder-sells-two-nursing-home-properties-for-177-5m/",
+   "source": "Skilled Nursing News",
+   "group": "industry",
+   "published": "2026-11-25T23:00:00Z"
+  },
+  {
+   "title": "Sonida CEO: Don’t Sacrifice Culture for Speedy Senior Living Growth",
+   "link": "https://seniorhousingnews.com/2026/11/30/sonida-ceo-dont-sacrifice-culture-for-speedy-senior-living-growth/",
+   "source": "Senior Housing News",
+   "group": "industry",
+   "published": "2026-11-30T20:12:05Z"
+  },
+  {
+   "title": "Why Investors Are Betting On AI-Powered Home-Based Care",
+   "link": "https://homehealthcarenews.com/2026/11/why-investors-are-betting-on-ai-powered-home-based-care/",
+   "source": "Home Health Care News",
+   "group": "industry",
+   "published": "2026-11-30T21:49:34Z"
+  },
+  {
+   "title": "Inside the Legal Pitfalls of Expanded Electronic Monitoring in Nursing Homes and Beyond",
+   "link": "https://skillednursingnews.com/2026/11/electronic-monitoring-expansion-seen-as-legal-pitfall-for-nursing-homes/",
    "source": "Skilled Nursing News",
    "group": "industry",
    "published": "2026-11-25T23:00:00Z"
@@ -65,11 +107,11 @@
    "published": "2026-11-25T19:38:12Z"
   },
   {
-   "title": "Inside the Legal Pitfalls of Expanded Electronic Monitoring in Nursing Homes and Beyond",
-   "link": "https://skillednursingnews.com/2026/11/electronic-monitoring-expansion-seen-as-legal-pitfall-for-nursing-homes/",
+   "title": "2026 Frontline Honors Awards: Early Bird Deadline Approaching",
+   "link": "https://skillednursingnews.com/2026/11/2026-frontline-honors-awards-early-bird-deadline-approaching/",
    "source": "Skilled Nursing News",
    "group": "industry",
-   "published": "2026-11-25T23:00:00Z"
+   "published": "2026-11-25T16:31:31Z"
   },
   {
    "title": "Affordable Senior Housing Operator Embrace Living Communities in Growth Mode, With Acquisitions, Renovations Planned",
@@ -86,11 +128,11 @@
    "published": "2026-11-25T18:24:48Z"
   },
   {
-   "title": "2026 Frontline Honors Awards: Early Bird Deadline Approaching",
-   "link": "https://skillednursingnews.com/2026/11/2026-frontline-honors-awards-early-bird-deadline-approaching/",
+   "title": "Skilled Nursing Dealbook: $51.2M Construction Loan for Florida Nursing Home Expansion; Merchants Capital Announces $135M VIUM Deal",
+   "link": "https://skillednursingnews.com/2026/11/skilled-nursing-dealbook-51-2m-construction-loan-for-florida-nursing-home-merchants-capital-announces-135m-vium-deal/",
    "source": "Skilled Nursing News",
    "group": "industry",
-   "published": "2026-11-25T16:31:31Z"
+   "published": "2026-11-24T23:00:00Z"
   },
   {
    "title": "‘Like Foraging in the Woods’: Adaptive Reuse Still Challenging for Senior Living Operators",
@@ -107,11 +149,11 @@
    "published": "2026-11-23T22:04:56Z"
   },
   {
-   "title": "Skilled Nursing Dealbook: $51.2M Construction Loan for Florida Nursing Home Expansion; Merchants Capital Announces $135M VIUM Deal",
-   "link": "https://skillednursingnews.com/2026/11/skilled-nursing-dealbook-51-2m-construction-loan-for-florida-nursing-home-merchants-capital-announces-135m-vium-deal/",
+   "title": "The Achilles’ Heel of Hospital Transfers to Nursing Homes: Documentation Gaps, Medication Management and Unrealistic Expectations",
+   "link": "https://skillednursingnews.com/2026/11/the-achilles-heel-of-hospital-transfers-to-nursing-homes-documentation-gaps-medication-management-and-unrealistic-expectations/",
    "source": "Skilled Nursing News",
    "group": "industry",
-   "published": "2026-11-24T23:00:00Z"
+   "published": "2026-11-23T23:00:00Z"
   },
   {
    "title": "Senior Living Deals, Uneven Occupancy Gains and Slow Development Shape Second Half of 2026",
@@ -128,11 +170,11 @@
    "published": "2026-11-20T21:29:59Z"
   },
   {
-   "title": "The Achilles’ Heel of Hospital Transfers to Nursing Homes: Documentation Gaps, Medication Management and Unrealistic Expectations",
-   "link": "https://skillednursingnews.com/2026/11/the-achilles-heel-of-hospital-transfers-to-nursing-homes-documentation-gaps-medication-management-and-unrealistic-expectations/",
+   "title": "Nursing Homes Get Creative With TikTok, iPhones and Celebrity Judges to Combat a Slow-Burning Staffing Crisis",
+   "link": "https://skillednursingnews.com/2026/11/nursing-homes-get-creative-with-tiktok-iphones-and-celebrity-judges-to-combat-a-slow-burning-staffing-crisis/",
    "source": "Skilled Nursing News",
    "group": "industry",
-   "published": "2026-11-23T23:00:00Z"
+   "published": "2026-11-20T23:00:00Z"
   },
   {
    "title": "‘Every Vendor Now Sells AI’: Senior Living Operators Build Guardrails for New Era of Tech",
@@ -149,11 +191,11 @@
    "published": "2026-11-20T21:15:10Z"
   },
   {
-   "title": "Nursing Homes Get Creative With TikTok, iPhones and Celebrity Judges to Combat a Slow-Burning Staffing Crisis",
-   "link": "https://skillednursingnews.com/2026/11/nursing-homes-get-creative-with-tiktok-iphones-and-celebrity-judges-to-combat-a-slow-burning-staffing-crisis/",
+   "title": "A New Era of Nursing Home-Hospital Collaboration: Why Facilities Are Embracing Clinical ‘Extenders’",
+   "link": "https://skillednursingnews.com/2026/11/a-new-era-of-collaboration-why-nursing-homes-and-hospitals-are-embracing-clinical-extenders/",
    "source": "Skilled Nursing News",
    "group": "industry",
-   "published": "2026-11-20T23:00:00Z"
+   "published": "2026-11-18T23:00:00Z"
   },
   {
    "title": "Movers and Shakers: Artis Appoints COO; LCS Promotes Leader",
@@ -168,48 +210,6 @@
    "source": "Home Health Care News",
    "group": "industry",
    "published": "2026-11-19T21:48:08Z"
-  },
-  {
-   "title": "A New Era of Nursing Home-Hospital Collaboration: Why Facilities Are Embracing Clinical ‘Extenders’",
-   "link": "https://skillednursingnews.com/2026/11/a-new-era-of-collaboration-why-nursing-homes-and-hospitals-are-embracing-clinical-extenders/",
-   "source": "Skilled Nursing News",
-   "group": "industry",
-   "published": "2026-11-18T23:00:00Z"
-  },
-  {
-   "title": "Merchants Capital to Acquire Remaining Ownership Stake of Vium Capital in $135M Deal",
-   "link": "https://seniorhousingnews.com/2026/11/20/merchants-capital-to-acquire-remaining-ownership-stake-of-vium-capital-in-135m-deal/",
-   "source": "Senior Housing News",
-   "group": "industry",
-   "published": "2026-11-20T22:21:12Z"
-  },
-  {
-   "title": "LUPA Risk, Training Needs Complicate Home Health’s Palliative Care Push",
-   "link": "https://homehealthcarenews.com/2026/11/lupa-risk-training-needs-complicate-home-healths-palliative-care-push/",
-   "source": "Home Health Care News",
-   "group": "industry",
-   "published": "2026-11-19T21:22:45Z"
-  },
-  {
-   "title": "Introducing the Winners of the 2026 SHN Architecture & Design Awards",
-   "link": "https://skillednursingnews.com/2026/11/introducing-the-winners-of-the-2026-shn-architecture-design-awards/",
-   "source": "Skilled Nursing News",
-   "group": "industry",
-   "published": "2026-11-18T21:29:56Z"
-  },
-  {
-   "title": "Senior Living Marketers Prepare for ‘Zero-Click Move-ins’ as Prospects Use AI Tools",
-   "link": "https://seniorhousingnews.com/2026/11/20/senior-living-marketers-prepare-for-zero-click-move-ins-as-prospects-use-ai-tools/",
-   "source": "Senior Housing News",
-   "group": "industry",
-   "published": "2026-11-20T20:19:13Z"
-  },
-  {
-   "title": "What SNL’s ‘Sister’ Gets Right About Home Care’s Caregiver-Support Opportunity",
-   "link": "https://homehealthcarenews.com/2026/11/what-snls-sister-gets-right-about-home-cares-caregiver-support-opportunity/",
-   "source": "Home Health Care News",
-   "group": "industry",
-   "published": "2026-11-19T19:39:46Z"
   }
  ],
  "regulatory": [
@@ -240,6 +240,13 @@
    "source": "CMS Newsroom",
    "group": "regulatory",
    "published": "2026-11-23T21:33:22Z"
+  },
+  {
+   "title": "Notice to Medicare Beneficiaries Whose Information was Used by Elite Diagnostics and Astro Diagnostics to Order COVID Tests",
+   "link": "https://www.justice.gov/usao-edmo/pr/notice-medicare-beneficiaries-whose-information-was-used-elite-diagnostics-and-astro",
+   "source": "U.S. Department of Justice",
+   "group": "regulatory",
+   "published": "2026-11-30T12:00:00Z"
   },
   {
    "title": "Nursing Homes Face Enrollment Hurdles, Tighter Deadlines Under CRUSH Proposed Rule",
@@ -324,13 +331,6 @@
    "source": "CMS Newsroom",
    "group": "regulatory",
    "published": "2026-11-17T21:14:42Z"
-  },
-  {
-   "title": "Medicare Home Health Payment Rule’s Anti-Fraud Measures Could Chill Investment In Care",
-   "link": "https://homehealthcarenews.com/2026/11/medicare-home-health-payment-rules-anti-fraud-measures-could-chill-investment-in-care/",
-   "source": "Home Health Care News",
-   "group": "industry",
-   "published": "2026-11-16T20:48:49Z"
   },
   {
    "title": "Medicare Shared Savings Program Accountable Care Organizations Performance Year 2025 Financial and Quality Results",
