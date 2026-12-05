@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-04T17:57:16Z",
+ "fetched_at": "2026-12-05T17:58:03Z",
  "sources": [
   {
    "name": "Skilled Nursing News",
@@ -37,12 +37,54 @@
    "name": "U.S. Department of Justice",
    "url": "https://www.justice.gov/news/rss?type=press_release",
    "ok": true,
-   "count": 2,
+   "count": 0,
    "error": "",
    "group": "regulatory"
   }
  ],
  "items": [
+  {
+   "title": "Quotes That Defined Skilled Nursing in 2026: REITs ‘Rip the Band-Aid,’ PE’s ‘Financial Gamesmanship’ and Growing ‘Nuclear Verdicts’",
+   "link": "https://skillednursingnews.com/2026/12/quotes-that-defined-skilled-nursing-in-2026-reits-rip-the-band-aid-pes-financial-gamesmanship-and-growing-nuclear-verdicts/",
+   "source": "Skilled Nursing News",
+   "group": "industry",
+   "published": "2026-12-04T23:03:15Z"
+  },
+  {
+   "title": "Senior Living Dealbook: Cascadia Healthcare Doubles Footprint; Continuum Advises on 1,062-Unit Sale",
+   "link": "https://seniorhousingnews.com/2026/12/04/senior-living-dealbook-cascadia-healthcare-doubles-footprint-continuum-advises-on-1062-unit-sale/",
+   "source": "Senior Housing News",
+   "group": "industry",
+   "published": "2026-12-04T22:19:28Z"
+  },
+  {
+   "title": "Beyond A Fast ‘Yes’: LifeCare’s Approach To Home Health Referrals",
+   "link": "https://homehealthcarenews.com/2026/12/beyond-a-fast-yes-lifecares-approach-to-home-health-referrals/",
+   "source": "Home Health Care News",
+   "group": "industry",
+   "published": "2026-12-04T21:37:17Z"
+  },
+  {
+   "title": "November Nursing Home Job Growth Ranks Among Year’s Best Despite Sluggish Health Care Hiring",
+   "link": "https://skillednursingnews.com/2026/12/november-nursing-home-job-growth-ranks-among-years-best-despite-sluggish-health-care-hiring/",
+   "source": "Skilled Nursing News",
+   "group": "industry",
+   "published": "2026-12-04T23:00:00Z"
+  },
+  {
+   "title": "Artemis Real Estate Partners Closes $3.4B Fund Targeting Senior Housing, Medical Outpatient Properties",
+   "link": "https://seniorhousingnews.com/2026/12/04/artemis-real-estate-partners-closes-3-4b-fund-targeting-senior-housing-medical-outpatient-properties/",
+   "source": "Senior Housing News",
+   "group": "industry",
+   "published": "2026-12-04T21:45:16Z"
+  },
+  {
+   "title": "VA Boosts 2027 Rates: Griswold, Visiting Angels And Right at Home Eye Growth",
+   "link": "https://homehealthcarenews.com/2026/12/va-boosts-2027-rates-griswold-visiting-angels-and-right-at-home-eye-growth/",
+   "source": "Home Health Care News",
+   "group": "industry",
+   "published": "2026-12-04T21:18:45Z"
+  },
   {
    "title": "‘Dynamic, Exciting, Optimistic Time’: Omega, Cascadia and Sage Execs on the Nursing Home Market and Payer Mindset",
    "link": "https://skillednursingnews.com/2026/12/dynamic-exciting-optimistic-time-omega-cascadia-and-sage-execs-on-the-nursing-home-market-and-payer-mindset/",
@@ -51,11 +93,11 @@
    "published": "2026-12-01T23:00:00Z"
   },
   {
-   "title": "Influential Intermediary: AI Tools Play Growing Role in Senior Living Prospect Decisions",
-   "link": "https://seniorhousingnews.com/2026/12/03/influential-intermediary-ai-tools-play-growing-role-in-senior-living-prospect-decisions/",
+   "title": "Senior Living Industry Must Not Overlook the Power of Play to Engage Residents",
+   "link": "https://seniorhousingnews.com/2026/12/04/senior-living-industry-must-not-overlook-the-power-of-play-to-engage-residents/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-03T22:16:53Z"
+   "published": "2026-12-04T19:24:33Z"
   },
   {
    "title": "What Care Hospice Plans For AccentCare’s Hospice Business",
@@ -72,11 +114,11 @@
    "published": "2026-12-01T23:00:00Z"
   },
   {
-   "title": "In the Pipeline: Sunrise Continues Construction in New York; Hemmingson Opens Idaho Community",
-   "link": "https://seniorhousingnews.com/2026/12/03/in-the-pipeline-sunrise-continues-construction-in-new-york-hemmingson-opens-idaho-community/",
+   "title": "Influential Intermediary: AI Tools Play Growing Role in Senior Living Prospect Decisions",
+   "link": "https://seniorhousingnews.com/2026/12/03/influential-intermediary-ai-tools-play-growing-role-in-senior-living-prospect-decisions/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-03T22:02:10Z"
+   "published": "2026-12-03T22:16:53Z"
   },
   {
    "title": "Roger Healthcare Raises $30M To Expand Home Health AI Platform",
@@ -93,11 +135,11 @@
    "published": "2026-11-30T23:00:00Z"
   },
   {
-   "title": "‘Make Hay While the Sun Shines’: Benchmark CEO Acts on Senior Living’s Big Moment",
-   "link": "https://seniorhousingnews.com/2026/12/03/make-hay-while-the-sun-shines-benchmark-ceo-acts-on-senior-livings-big-moment/",
+   "title": "In the Pipeline: Sunrise Continues Construction in New York; Hemmingson Opens Idaho Community",
+   "link": "https://seniorhousingnews.com/2026/12/03/in-the-pipeline-sunrise-continues-construction-in-new-york-hemmingson-opens-idaho-community/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-03T19:45:25Z"
+   "published": "2026-12-03T22:02:10Z"
   },
   {
    "title": "AccentCare Plans To Sell Hospice Arm To PE-Backed Care Hospice",
@@ -114,11 +156,11 @@
    "published": "2026-11-30T23:00:00Z"
   },
   {
-   "title": "Chiron Real Estate Continues SHOP Growth Strategy With Planned $365M, 3-Community Deal",
-   "link": "https://seniorhousingnews.com/2026/12/02/chiron-real-estate-continues-shop-growth-strategy-with-planned-365m-3-community-deal/",
+   "title": "‘Make Hay While the Sun Shines’: Benchmark CEO Acts on Senior Living’s Big Moment",
+   "link": "https://seniorhousingnews.com/2026/12/03/make-hay-while-the-sun-shines-benchmark-ceo-acts-on-senior-livings-big-moment/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-02T22:23:22Z"
+   "published": "2026-12-03T19:45:25Z"
   },
   {
    "title": "Earlier Identification, Coordinated Services Prevent Hospitalizations, Keep Patients At Home",
@@ -135,11 +177,11 @@
    "published": "2026-11-30T22:06:03Z"
   },
   {
-   "title": "How WesleyLife, Masonicare Help Senior Living Residents Stay When Their Money Runs Out",
-   "link": "https://seniorhousingnews.com/2026/12/02/how-wesleylife-masonicare-help-senior-living-residents-stay-when-their-money-runs-out/",
+   "title": "Chiron Real Estate Continues SHOP Growth Strategy With Planned $365M, 3-Community Deal",
+   "link": "https://seniorhousingnews.com/2026/12/02/chiron-real-estate-continues-shop-growth-strategy-with-planned-365m-3-community-deal/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-02T20:02:09Z"
+   "published": "2026-12-02T22:23:22Z"
   },
   {
    "title": "Home Health Referral Acceptance Rises As Patient Acuity Increases",
@@ -156,11 +198,11 @@
    "published": "2026-11-25T23:00:00Z"
   },
   {
-   "title": "Fitch Ratings: Neutral 2027 Outlook for Life Plan Communities as Housing Headwinds Emerge",
-   "link": "https://seniorhousingnews.com/2026/12/01/fitch-ratings-neutral-2027-outlook-for-life-plan-communities-as-housing-headwinds-emerge/",
+   "title": "How WesleyLife, Masonicare Help Senior Living Residents Stay When Their Money Runs Out",
+   "link": "https://seniorhousingnews.com/2026/12/02/how-wesleylife-masonicare-help-senior-living-residents-stay-when-their-money-runs-out/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-01T22:18:47Z"
+   "published": "2026-12-02T20:02:09Z"
   },
   {
    "title": "Why Investors Are Betting On AI-Powered Home-Based Care",
@@ -168,48 +210,6 @@
    "source": "Home Health Care News",
    "group": "industry",
    "published": "2026-11-30T21:49:34Z"
-  },
-  {
-   "title": "Inside the Legal Pitfalls of Expanded Electronic Monitoring in Nursing Homes and Beyond",
-   "link": "https://skillednursingnews.com/2026/11/electronic-monitoring-expansion-seen-as-legal-pitfall-for-nursing-homes/",
-   "source": "Skilled Nursing News",
-   "group": "industry",
-   "published": "2026-11-25T23:00:00Z"
-  },
-  {
-   "title": "Cornerstone Management Names Senior Living Veteran CEO Ahead of Planned Growth",
-   "link": "https://seniorhousingnews.com/2026/12/01/cornerstone-management-names-senior-living-veteran-ceo-ahead-of-planned-growth/",
-   "source": "Senior Housing News",
-   "group": "industry",
-   "published": "2026-12-01T22:02:13Z"
-  },
-  {
-   "title": "The Top 10 Home Health Care News Stories Of 2026",
-   "link": "https://homehealthcarenews.com/2026/11/the-top-10-home-health-care-news-stories-of-2026/",
-   "source": "Home Health Care News",
-   "group": "industry",
-   "published": "2026-11-25T19:38:12Z"
-  },
-  {
-   "title": "2026 Frontline Honors Awards: Early Bird Deadline Approaching",
-   "link": "https://skillednursingnews.com/2026/11/2026-frontline-honors-awards-early-bird-deadline-approaching/",
-   "source": "Skilled Nursing News",
-   "group": "industry",
-   "published": "2026-11-25T16:31:31Z"
-  },
-  {
-   "title": "Occupancy, Costs, Quality: Brookdale CEO Keeps Eye on Senior Living’s Levers of Success",
-   "link": "https://seniorhousingnews.com/2026/12/01/occupancy-costs-quality-brookdale-ceo-keeps-eye-on-senior-livings-levers-of-success/",
-   "source": "Senior Housing News",
-   "group": "industry",
-   "published": "2026-12-01T21:23:06Z"
-  },
-  {
-   "title": "InnovAge PACE Provider Agrees To Pay $36M Over Alleged Specialist Care Delays",
-   "link": "https://homehealthcarenews.com/2026/11/innovage-pace-provider-agrees-to-pay-36m-over-alleged-specialist-care-delays/",
-   "source": "Home Health Care News",
-   "group": "industry",
-   "published": "2026-11-25T18:24:48Z"
   }
  ],
  "regulatory": [
@@ -235,13 +235,6 @@
    "published": "2026-11-23T21:33:22Z"
   },
   {
-   "title": "Los Angeles-Area Doctor Pleads Guilty to $10M Hospice Fraud Scheme Targeting Medicare",
-   "link": "https://www.justice.gov/opa/pr/los-angeles-area-doctor-pleads-guilty-10m-hospice-fraud-scheme-targeting-medicare",
-   "source": "U.S. Department of Justice",
-   "group": "regulatory",
-   "published": "2026-12-04T12:00:00Z"
-  },
-  {
    "title": "‘Little Opportunity to Prepare’: Star Ratings Could Take a Hit from CMS’ Updates to MDS Nursing Home Quality Measures",
    "link": "https://skillednursingnews.com/2026/12/little-opportunity-to-prepare-star-ratings-could-take-a-hit-from-cms-updates-to-mds-nursing-home-quality-measures/",
    "source": "Skilled Nursing News",
@@ -263,13 +256,6 @@
    "published": "2026-11-20T22:33:12Z"
   },
   {
-   "title": "FBI “Most Wanted Fraudster” returned to Houston to face charges in $142M Medicare fraud scheme",
-   "link": "https://www.justice.gov/usao-sdtx/pr/fbi-most-wanted-fraudster-returned-houston-face-charges-142m-medicare-fraud-scheme",
-   "source": "U.S. Department of Justice",
-   "group": "regulatory",
-   "published": "2026-12-04T12:00:00Z"
-  },
-  {
    "title": "Bill Targets Nursing Home Staffing and Medicaid Spending in State",
    "link": "https://skillednursingnews.com/2026/11/bill-targets-nursing-home-staffing-and-medicaid-spending-in-state/",
    "source": "Skilled Nursing News",
@@ -289,20 +275,6 @@
    "source": "CMS Newsroom",
    "group": "regulatory",
    "published": "2026-11-20T22:23:31Z"
-  },
-  {
-   "title": "Nursing Homes Face Enrollment Hurdles, Tighter Deadlines Under CRUSH Proposed Rule",
-   "link": "https://skillednursingnews.com/2026/11/nursing-homes-face-enrollment-hurdles-tighter-deadlines-under-crush-proposed-rule/",
-   "source": "Skilled Nursing News",
-   "group": "industry",
-   "published": "2026-11-18T23:00:00Z"
-  },
-  {
-   "title": "Inside CMS’ Efforts to Stop Hospice Fraud — And What Home Health Providers Can Learn",
-   "link": "https://homehealthcarenews.com/2026/11/inside-cms-efforts-to-identify-and-stop-hospice-fraud/",
-   "source": "Home Health Care News",
-   "group": "industry",
-   "published": "2026-11-20T11:16:49Z"
   },
   {
    "title": "CMS CRUSH Proposed Rule Aims to Reap Nearly $90 Billion for Taxpayers in Savings by Targeting Fraud Across Medicare, Medicaid/CHIP, and the Marketplace",
