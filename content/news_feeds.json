@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-07T22:51:23Z",
+ "fetched_at": "2026-12-08T21:21:37Z",
  "sources": [
   {
    "name": "Skilled Nursing News",
@@ -29,7 +29,7 @@
    "name": "CMS Newsroom",
    "url": "https://www.cms.gov/newsroom/rss-feeds",
    "ok": true,
-   "count": 7,
+   "count": 4,
    "error": "",
    "group": "regulatory"
   },
@@ -44,6 +44,27 @@
  ],
  "items": [
   {
+   "title": "Most-Read Skilled Nursing News Stories of 2026",
+   "link": "https://skillednursingnews.com/2026/12/most-read-skilled-nursing-news-stories-of-2026/",
+   "source": "Skilled Nursing News",
+   "group": "industry",
+   "published": "2026-12-08T00:44:43Z"
+  },
+  {
+   "title": "Movers and Shakers: Acts Announces Leadership Changes; Former Welltower Executive Joins Senwell",
+   "link": "https://seniorhousingnews.com/2026/12/08/movers-and-shakers-acts-announces-leadership-changes-former-welltower-executive-joins-senwell/",
+   "source": "Senior Housing News",
+   "group": "industry",
+   "published": "2026-12-08T21:09:22Z"
+  },
+  {
+   "title": "2027 Future of Home Care Report Finds Caregiver Shortages Rising as Agencies Prioritize Company Culture and AI",
+   "link": "https://homehealthcarenews.com/2026/12/2027-future-of-home-care-report-finds-caregiver-shortages-rising-as-agencies-prioritize-company-culture-and-ai/",
+   "source": "Home Health Care News",
+   "group": "industry",
+   "published": "2026-12-08T12:55:34Z"
+  },
+  {
    "title": "Quotes That Defined Skilled Nursing in 2026: REITs ‘Rip the Band-Aid,’ PE’s ‘Financial Gamesmanship’ and Growing ‘Nuclear Verdicts’",
    "link": "https://skillednursingnews.com/2026/12/quotes-that-defined-skilled-nursing-in-2026-reits-rip-the-band-aid-pes-financial-gamesmanship-and-growing-nuclear-verdicts/",
    "source": "Skilled Nursing News",
@@ -51,11 +72,11 @@
    "published": "2026-12-04T23:03:15Z"
   },
   {
-   "title": "Pedal to the Metal: Erickson Senior living Fires Up $4B Development Plan",
-   "link": "https://seniorhousingnews.com/2026/12/07/pedal-to-the-metal-erickson-senior-living-fires-up-4b-development-plan/",
+   "title": "Senior Living Operators Stress the Small Things to Up Hospitality for the Boomers",
+   "link": "https://seniorhousingnews.com/2026/12/08/senior-living-operators-stress-the-small-things-to-up-hospitality-for-the-boomers/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-07T20:18:04Z"
+   "published": "2026-12-08T21:06:38Z"
   },
   {
    "title": "‘Baby Out With The Bath Water’: Best Life Brands CEO’s Plans For Growth Under Extended Moratorium",
@@ -72,11 +93,11 @@
    "published": "2026-12-04T23:00:00Z"
   },
   {
-   "title": "Sienna to Buy 5 Properties in Quebec for $399M, Growing Holdings By 20%",
-   "link": "https://seniorhousingnews.com/2026/12/07/sienna-to-buy-5-properties-in-quebec-for-399m-growing-holdings-by-20/",
+   "title": "Pedal to the Metal: Erickson Senior Living Advances $4B Development Plan",
+   "link": "https://seniorhousingnews.com/2026/12/07/pedal-to-the-metal-erickson-senior-living-fires-up-4b-development-plan/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-07T19:33:12Z"
+   "published": "2026-12-07T20:18:04Z"
   },
   {
    "title": "Beyond A Fast ‘Yes’: LifeCare’s Approach To Home Health Referrals",
@@ -93,11 +114,11 @@
    "published": "2026-12-01T23:00:00Z"
   },
   {
-   "title": "Senior Living Dealbook: Cascadia Healthcare Doubles Footprint; Continuum Advises on 1,062-Unit Sale",
-   "link": "https://seniorhousingnews.com/2026/12/04/senior-living-dealbook-cascadia-healthcare-doubles-footprint-continuum-advises-on-1062-unit-sale/",
+   "title": "Sienna to Buy 5 Properties in Quebec for $399M, Growing Holdings By 20%",
+   "link": "https://seniorhousingnews.com/2026/12/07/sienna-to-buy-5-properties-in-quebec-for-399m-growing-holdings-by-20/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-04T22:19:28Z"
+   "published": "2026-12-07T19:33:12Z"
   },
   {
    "title": "VA Boosts 2027 Rates: Griswold, Visiting Angels And Right at Home Eye Growth",
@@ -114,11 +135,11 @@
    "published": "2026-12-01T23:00:00Z"
   },
   {
-   "title": "Artemis Real Estate Partners Closes $3.4B Fund Targeting Senior Housing, Medical Outpatient Properties",
-   "link": "https://seniorhousingnews.com/2026/12/04/artemis-real-estate-partners-closes-3-4b-fund-targeting-senior-housing-medical-outpatient-properties/",
+   "title": "Senior Living Dealbook: Cascadia Healthcare Doubles Footprint; Continuum Advises on 1,062-Unit Sale",
+   "link": "https://seniorhousingnews.com/2026/12/04/senior-living-dealbook-cascadia-healthcare-doubles-footprint-continuum-advises-on-1062-unit-sale/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-04T21:45:16Z"
+   "published": "2026-12-04T22:19:28Z"
   },
   {
    "title": "What Care Hospice Plans For AccentCare’s Hospice Business",
@@ -135,11 +156,11 @@
    "published": "2026-11-30T23:00:00Z"
   },
   {
-   "title": "Senior Living Industry Must Not Overlook the Power of Play to Engage Residents",
-   "link": "https://seniorhousingnews.com/2026/12/04/senior-living-industry-must-not-overlook-the-power-of-play-to-engage-residents/",
+   "title": "Artemis Real Estate Partners Closes $3.4B Fund Targeting Senior Housing, Medical Outpatient Properties",
+   "link": "https://seniorhousingnews.com/2026/12/04/artemis-real-estate-partners-closes-3-4b-fund-targeting-senior-housing-medical-outpatient-properties/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-04T19:24:33Z"
+   "published": "2026-12-04T21:45:16Z"
   },
   {
    "title": "Roger Healthcare Raises $30M To Expand Home Health AI Platform",
@@ -156,11 +177,11 @@
    "published": "2026-11-30T23:00:00Z"
   },
   {
-   "title": "Influential Intermediary: AI Tools Play Growing Role in Senior Living Prospect Decisions",
-   "link": "https://seniorhousingnews.com/2026/12/03/influential-intermediary-ai-tools-play-growing-role-in-senior-living-prospect-decisions/",
+   "title": "Senior Living Industry Must Not Overlook the Power of Play to Engage Residents",
+   "link": "https://seniorhousingnews.com/2026/12/04/senior-living-industry-must-not-overlook-the-power-of-play-to-engage-residents/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-03T22:16:53Z"
+   "published": "2026-12-04T19:24:33Z"
   },
   {
    "title": "AccentCare Plans To Sell Hospice Arm To PE-Backed Care Hospice",
@@ -177,11 +198,11 @@
    "published": "2026-11-30T22:06:03Z"
   },
   {
-   "title": "In the Pipeline: Sunrise Continues Construction in New York; Hemmingson Opens Idaho Community",
-   "link": "https://seniorhousingnews.com/2026/12/03/in-the-pipeline-sunrise-continues-construction-in-new-york-hemmingson-opens-idaho-community/",
+   "title": "Influential Intermediary: AI Tools Play Growing Role in Senior Living Prospect Decisions",
+   "link": "https://seniorhousingnews.com/2026/12/03/influential-intermediary-ai-tools-play-growing-role-in-senior-living-prospect-decisions/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-03T22:02:10Z"
+   "published": "2026-12-03T22:16:53Z"
   },
   {
    "title": "Earlier Identification, Coordinated Services Prevent Hospitalizations, Keep Patients At Home",
@@ -189,27 +210,6 @@
    "source": "Home Health Care News",
    "group": "industry",
    "published": "2026-12-02T22:17:32Z"
-  },
-  {
-   "title": "Centers Health Care Co-Founder Sells Two Nursing Home Properties for $177.5M",
-   "link": "https://skillednursingnews.com/2026/11/centers-health-care-co-founder-sells-two-nursing-home-properties-for-177-5m/",
-   "source": "Skilled Nursing News",
-   "group": "industry",
-   "published": "2026-11-25T23:00:00Z"
-  },
-  {
-   "title": "‘Make Hay While the Sun Shines’: Benchmark CEO Acts on Senior Living’s Big Moment",
-   "link": "https://seniorhousingnews.com/2026/12/03/make-hay-while-the-sun-shines-benchmark-ceo-acts-on-senior-livings-big-moment/",
-   "source": "Senior Housing News",
-   "group": "industry",
-   "published": "2026-12-03T19:45:25Z"
-  },
-  {
-   "title": "Home Health Referral Acceptance Rises As Patient Acuity Increases",
-   "link": "https://homehealthcarenews.com/2026/11/home-health-referral-acceptance-rises-as-patient-acuity-increases/",
-   "source": "Home Health Care News",
-   "group": "industry",
-   "published": "2026-11-30T21:59:46Z"
   }
  ],
  "regulatory": [
@@ -221,11 +221,11 @@
    "published": "2026-12-07T22:38:19Z"
   },
   {
-   "title": "Court Upholds Enhabit, Encompass Health’s Right To 43% Of VitalCaring Distributions",
-   "link": "https://homehealthcarenews.com/2026/12/court-upholds-enhabit-encompass-healths-right-to-43-of-vitalcaring-distributions/",
+   "title": "What CMS’ CRUSH Proposed Fraud Rule Means For Home Health",
+   "link": "https://homehealthcarenews.com/2026/12/what-cms-crush-proposed-fraud-rule-means-for-home-health/",
    "source": "Home Health Care News",
    "group": "industry",
-   "published": "2026-12-07T20:46:01Z"
+   "published": "2026-12-08T20:43:56Z"
   },
   {
    "title": "HHS Announces $47 Million in MAHA ELEVATE Awards to 15 Organizations to Test Chronic Disease Prevention Approaches in Medicare",
@@ -236,10 +236,10 @@
   },
   {
    "title": "Pennsylvania Woman Pleads Guilty to Defrauding Minnesota Medicaid Housing Services Program",
-   "link": "https://www.justice.gov/opa/pr/pennsylvania-woman-pleads-guilty-defrauding-minnesota-medicaid-housing-services-program",
+   "link": "https://www.justice.gov/usao-mn/pr/pennsylvania-woman-pleads-guilty-defrauding-minnesota-medicaid-housing-services-program",
    "source": "U.S. Department of Justice",
    "group": "regulatory",
-   "published": "2026-12-07T12:00:00Z"
+   "published": "2026-12-08T12:00:00Z"
   },
   {
    "title": "As States Push Minimum Staffing Standards, One Regional Operator Invests $35M into Workforce Program",
@@ -249,11 +249,11 @@
    "published": "2026-12-02T23:00:00Z"
   },
   {
-   "title": "‘The Day Of Reckoning’: Home-Based Care Leaders Anchor Growth In Hyper-Compliance",
-   "link": "https://homehealthcarenews.com/2026/12/the-day-of-reckoning-how-home-based-care-leaders-anchor-growth-in-hyper-compliance/",
+   "title": "Court Upholds Enhabit, Encompass Health’s Right To 43% Of VitalCaring Distributions",
+   "link": "https://homehealthcarenews.com/2026/12/court-upholds-enhabit-encompass-healths-right-to-43-of-vitalcaring-distributions/",
    "source": "Home Health Care News",
    "group": "industry",
-   "published": "2026-12-01T21:20:18Z"
+   "published": "2026-12-07T20:46:01Z"
   },
   {
    "title": "CMS Proposes Reforms to Strengthen Competition, Elevate Care Quality, and Expand Beneficiary Choice in Medicare Advantage",
@@ -270,11 +270,11 @@
    "published": "2026-12-02T23:00:00Z"
   },
   {
-   "title": "States Plan New Medicaid Home Care Limits For 2027",
-   "link": "https://homehealthcarenews.com/2026/12/states-plan-new-medicaid-home-care-limits-for-2027/",
+   "title": "‘The Day Of Reckoning’: Home-Based Care Leaders Anchor Growth In Hyper-Compliance",
+   "link": "https://homehealthcarenews.com/2026/12/the-day-of-reckoning-how-home-based-care-leaders-anchor-growth-in-hyper-compliance/",
    "source": "Home Health Care News",
    "group": "industry",
-   "published": "2026-12-01T21:01:06Z"
+   "published": "2026-12-01T21:20:18Z"
   },
   {
    "title": "Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Medicare Cost Plan Program (CMS-4214-P2)",
@@ -284,18 +284,11 @@
    "published": "2026-11-20T22:23:31Z"
   },
   {
-   "title": "Bill Targets Nursing Home Staffing and Medicaid Spending in State",
-   "link": "https://skillednursingnews.com/2026/11/bill-targets-nursing-home-staffing-and-medicaid-spending-in-state/",
-   "source": "Skilled Nursing News",
-   "group": "industry",
-   "published": "2026-11-20T23:00:00Z"
-  },
-  {
-   "title": "What DOL’s New Worker Classification Rule Means For Home-Based Care Providers",
-   "link": "https://homehealthcarenews.com/2026/11/what-dols-new-worker-classification-rule-means-for-home-based-care-providers/",
+   "title": "States Plan New Medicaid Home Care Limits For 2027",
+   "link": "https://homehealthcarenews.com/2026/12/states-plan-new-medicaid-home-care-limits-for-2027/",
    "source": "Home Health Care News",
    "group": "industry",
-   "published": "2026-11-24T21:20:45Z"
+   "published": "2026-12-01T21:01:06Z"
   },
   {
    "title": "CMS CRUSH Proposed Rule Aims to Reap Nearly $90 Billion for Taxpayers in Savings by Targeting Fraud Across Medicare, Medicaid/CHIP, and the Marketplace",
@@ -303,27 +296,6 @@
    "source": "CMS Newsroom",
    "group": "regulatory",
    "published": "2026-11-20T17:17:04Z"
-  },
-  {
-   "title": "2027 Medicare Parts A & B Premiums and Deductibles",
-   "link": "https://www.cms.gov/newsroom/fact-sheets/2027-medicare-parts-b-premiums-deductibles",
-   "source": "CMS Newsroom",
-   "group": "regulatory",
-   "published": "2026-11-17T21:15:18Z"
-  },
-  {
-   "title": "Medicare Shared Savings Program Saves More Than $2.5 Billion as Participating ACOs Reach Record 12.6 Million Beneficiaries",
-   "link": "https://www.cms.gov/newsroom/press-releases/medicare-shared-savings-program-saves-more-2-5-billion-participating-acos-reach-record-12-6-million",
-   "source": "CMS Newsroom",
-   "group": "regulatory",
-   "published": "2026-11-17T21:14:42Z"
-  },
-  {
-   "title": "Medicare Shared Savings Program Accountable Care Organizations Performance Year 2025 Financial and Quality Results",
-   "link": "https://www.cms.gov/newsroom/fact-sheets/medicare-shared-savings-program-accountable-care-organizations-performance-year-2025-financial",
-   "source": "CMS Newsroom",
-   "group": "regulatory",
-   "published": "2026-11-17T21:14:09Z"
   }
  ]
 }
