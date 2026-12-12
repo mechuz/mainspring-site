@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-11T02:37:00Z",
+ "fetched_at": "2026-12-12T02:28:03Z",
  "sources": [
   {
    "name": "Skilled Nursing News",
@@ -29,7 +29,7 @@
    "name": "CMS Newsroom",
    "url": "https://www.cms.gov/newsroom/rss-feeds",
    "ok": true,
-   "count": 4,
+   "count": 1,
    "error": "",
    "group": "regulatory"
   },
@@ -37,25 +37,46 @@
    "name": "U.S. Department of Justice",
    "url": "https://www.justice.gov/news/rss?type=press_release",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": "",
    "group": "regulatory"
   }
  ],
  "items": [
   {
-   "title": "AHCA Report Highlights 39 State-Level Nursing Home Workforce Initiatives, Solutions to Staff Shortage",
-   "link": "https://skillednursingnews.com/2026/12/ahca-report-highlights-39-state-level-nursing-home-workforce-initiatives-solutions-to-staff-shortage/",
+   "title": "Skilled Nursing Dealbook: Cascadia Doubles Footprint to 111 Facilities; CIBC Provides $123M in Financing for 25-Facility Portfolio",
+   "link": "https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-cascadia-doubles-footprint-to-111-facilities-cibc-provides-123m-in-financing-for-25-facility-portfolio/",
    "source": "Skilled Nursing News",
    "group": "industry",
-   "published": "2026-12-09T23:00:00Z"
+   "published": "2026-12-11T23:00:00Z"
   },
   {
-   "title": "Where You Live Matters Gains Steam as Operators Embrace Industry-Led Referral Site",
-   "link": "https://seniorhousingnews.com/2026/12/10/where-you-live-matters-gains-steam-as-operators-embrace-industry-led-referral-site/",
+   "title": "Senior Housing and Care Industry Needs 675,000 New Workers by 2035",
+   "link": "https://seniorhousingnews.com/2026/12/11/senior-housing-and-care-industry-needs-675000-new-workers-by-2035/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-10T22:23:31Z"
+   "published": "2026-12-11T22:42:50Z"
+  },
+  {
+   "title": "More Work, No Extra Pay: Expanding Responsibilities Squeeze Home-Based Care Providers",
+   "link": "https://homehealthcarenews.com/2026/12/more-work-no-extra-pay-expanding-responsibilities-squeeze-home-based-care-providers/",
+   "source": "Home Health Care News",
+   "group": "industry",
+   "published": "2026-12-11T20:29:12Z"
+  },
+  {
+   "title": "How Nursing Home Operators Can Make Assessments More Defensible, Data-Driven",
+   "link": "https://skillednursingnews.com/2026/12/how-nursing-home-operators-can-make-assessments-more-defensible-data-driven/",
+   "source": "Skilled Nursing News",
+   "group": "industry",
+   "published": "2026-12-11T23:00:00Z"
+  },
+  {
+   "title": "For Senior Living Operators, Adding In-Home Services is a ‘No-Brainer’",
+   "link": "https://seniorhousingnews.com/2026/12/11/for-senior-living-operators-adding-in-home-services-is-a-no-brainer/",
+   "source": "Senior Housing News",
+   "group": "industry",
+   "published": "2026-12-11T21:38:22Z"
   },
   {
    "title": "BrightStar Care Names 2 C-Suite Execs; Bayada Appoints Chief Of Staff",
@@ -65,18 +86,18 @@
    "published": "2026-12-10T21:43:40Z"
   },
   {
-   "title": "[UPDATED] Ensign to Acquire Cantex’s 38 Texas Nursing Facilities in $1.06 Billion Deal",
-   "link": "https://skillednursingnews.com/2026/12/breaking-ensign-to-acquire-cantexs-38-texas-nursing-facilities-in-1-06-billion-deal/",
+   "title": "AHCA Report Highlights 39 State-Level Nursing Home Workforce Initiatives, Solutions to Staff Shortage",
+   "link": "https://skillednursingnews.com/2026/12/ahca-report-highlights-39-state-level-nursing-home-workforce-initiatives-solutions-to-staff-shortage/",
    "source": "Skilled Nursing News",
    "group": "industry",
-   "published": "2026-12-09T14:55:44Z"
+   "published": "2026-12-09T23:00:00Z"
   },
   {
-   "title": "In the Pipeline: FDU Plans Intergenerational Development in New Jersey; Standard Communities Enters Tennessee",
-   "link": "https://seniorhousingnews.com/2026/12/10/in-the-pipeline-fdu-plans-intergenerational-development-in-new-jersey-standard-communities-enters-tennessee/",
+   "title": "Nearly Half of Senior Living Nonprofit CEOs Earn Between $300,000, $450,000 Annually",
+   "link": "https://seniorhousingnews.com/2026/12/11/nearly-half-of-senior-living-nonprofit-ceos-earn-between-300000-450000-annually/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-10T22:16:10Z"
+   "published": "2026-12-11T20:00:27Z"
   },
   {
    "title": "What Senior Living’s Home Care Expansion Means For Personal Care Agencies",
@@ -86,18 +107,18 @@
    "published": "2026-12-10T21:43:29Z"
   },
   {
-   "title": "JAMA Study Warns of Widespread Wildfire Exposure and Preparedness Gaps in Nursing Homes",
-   "link": "https://skillednursingnews.com/2026/12/jama-study-warns-of-widespread-wildfire-exposure-and-preparedness-gaps-in-nursing-homes/",
+   "title": "[UPDATED] Ensign to Acquire Cantex’s 38 Texas Nursing Facilities in $1.06 Billion Deal",
+   "link": "https://skillednursingnews.com/2026/12/breaking-ensign-to-acquire-cantexs-38-texas-nursing-facilities-in-1-06-billion-deal/",
    "source": "Skilled Nursing News",
    "group": "industry",
-   "published": "2026-12-08T23:24:00Z"
+   "published": "2026-12-09T14:55:44Z"
   },
   {
-   "title": "Senior Living Dealbook: Cedarhust Expands in St. Louis; Ziegler Advises on $26.6M Sale",
-   "link": "https://seniorhousingnews.com/2026/12/09/senior-living-dealbook-cedarhust-expands-in-st-louis-ziegler-advises-on-26-6m-sale/",
+   "title": "Where You Live Matters Gains Steam as Operators Embrace Industry-Led Referral Site",
+   "link": "https://seniorhousingnews.com/2026/12/10/where-you-live-matters-gains-steam-as-operators-embrace-industry-led-referral-site/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-09T22:32:23Z"
+   "published": "2026-12-10T22:23:31Z"
   },
   {
    "title": "The ‘Secret Sauce’: Telehealth’s Role In In-Home Primary Care",
@@ -107,18 +128,18 @@
    "published": "2026-12-09T21:31:28Z"
   },
   {
-   "title": "‘More Alligators in the River’: Inside Legal Risks for Nursing Homes in 2027",
-   "link": "https://skillednursingnews.com/2026/12/more-alligators-in-the-river-inside-legal-risks-for-nursing-homes-in-2027/",
+   "title": "JAMA Study Warns of Widespread Wildfire Exposure and Preparedness Gaps in Nursing Homes",
+   "link": "https://skillednursingnews.com/2026/12/jama-study-warns-of-widespread-wildfire-exposure-and-preparedness-gaps-in-nursing-homes/",
    "source": "Skilled Nursing News",
    "group": "industry",
-   "published": "2026-12-08T23:01:23Z"
+   "published": "2026-12-08T23:24:00Z"
   },
   {
-   "title": "How Senior Living Providers Tweak Staffing, Use Data to Solve Operational Blind Spots",
-   "link": "https://seniorhousingnews.com/2026/12/09/how-senior-living-providers-tweak-staffing-use-data-to-solve-operational-blind-spots/",
+   "title": "In the Pipeline: FDU Plans Intergenerational Development in New Jersey; Standard Communities Enters Tennessee",
+   "link": "https://seniorhousingnews.com/2026/12/10/in-the-pipeline-fdu-plans-intergenerational-development-in-new-jersey-standard-communities-enters-tennessee/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-09T18:41:08Z"
+   "published": "2026-12-10T22:16:10Z"
   },
   {
    "title": "Aveanna CEO: Wave Of Small Home Health Sellers Coming To Market",
@@ -128,18 +149,18 @@
    "published": "2026-12-08T21:24:38Z"
   },
   {
-   "title": "Most-Read Skilled Nursing News Stories of 2026",
-   "link": "https://skillednursingnews.com/2026/12/most-read-skilled-nursing-news-stories-of-2026/",
+   "title": "‘More Alligators in the River’: Inside Legal Risks for Nursing Homes in 2027",
+   "link": "https://skillednursingnews.com/2026/12/more-alligators-in-the-river-inside-legal-risks-for-nursing-homes-in-2027/",
    "source": "Skilled Nursing News",
    "group": "industry",
-   "published": "2026-12-08T00:44:43Z"
+   "published": "2026-12-08T23:01:23Z"
   },
   {
-   "title": "Movers and Shakers: Acts Announces Leadership Changes; Former Welltower Leader Joins Senwell",
-   "link": "https://seniorhousingnews.com/2026/12/08/movers-and-shakers-acts-announces-leadership-changes-former-welltower-executive-joins-senwell/",
+   "title": "Senior Living Dealbook: Cedarhust Expands in St. Louis; Ziegler Advises on $26.6M Sale",
+   "link": "https://seniorhousingnews.com/2026/12/09/senior-living-dealbook-cedarhust-expands-in-st-louis-ziegler-advises-on-26-6m-sale/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-08T21:09:22Z"
+   "published": "2026-12-09T22:32:23Z"
   },
   {
    "title": "2027 Future of Home Care Report Finds Caregiver Shortages Rising as Agencies Prioritize Company Culture and AI",
@@ -149,18 +170,18 @@
    "published": "2026-12-08T12:55:34Z"
   },
   {
-   "title": "Quotes That Defined Skilled Nursing in 2026: REITs ‘Rip the Band-Aid,’ PE’s ‘Financial Gamesmanship’ and Growing ‘Nuclear Verdicts’",
-   "link": "https://skillednursingnews.com/2026/12/quotes-that-defined-skilled-nursing-in-2026-reits-rip-the-band-aid-pes-financial-gamesmanship-and-growing-nuclear-verdicts/",
+   "title": "Most-Read Skilled Nursing News Stories of 2026",
+   "link": "https://skillednursingnews.com/2026/12/most-read-skilled-nursing-news-stories-of-2026/",
    "source": "Skilled Nursing News",
    "group": "industry",
-   "published": "2026-12-04T23:03:15Z"
+   "published": "2026-12-08T00:44:43Z"
   },
   {
-   "title": "Senior Living Operators Stress the Small Things to Up Hospitality for the Boomers",
-   "link": "https://seniorhousingnews.com/2026/12/08/senior-living-operators-stress-the-small-things-to-up-hospitality-for-the-boomers/",
+   "title": "How Senior Living Providers Tweak Staffing, Use Data to Solve Operational Blind Spots",
+   "link": "https://seniorhousingnews.com/2026/12/09/how-senior-living-providers-tweak-staffing-use-data-to-solve-operational-blind-spots/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-08T21:06:38Z"
+   "published": "2026-12-09T18:41:08Z"
   },
   {
    "title": "‘Baby Out With The Bath Water’: Best Life Brands CEO’s Plans For Growth Under Extended Moratorium",
@@ -170,18 +191,18 @@
    "published": "2026-12-07T21:43:39Z"
   },
   {
-   "title": "November Nursing Home Job Growth Ranks Among Year’s Best Despite Sluggish Health Care Hiring",
-   "link": "https://skillednursingnews.com/2026/12/november-nursing-home-job-growth-ranks-among-years-best-despite-sluggish-health-care-hiring/",
+   "title": "Quotes That Defined Skilled Nursing in 2026: REITs ‘Rip the Band-Aid,’ PE’s ‘Financial Gamesmanship’ and Growing ‘Nuclear Verdicts’",
+   "link": "https://skillednursingnews.com/2026/12/quotes-that-defined-skilled-nursing-in-2026-reits-rip-the-band-aid-pes-financial-gamesmanship-and-growing-nuclear-verdicts/",
    "source": "Skilled Nursing News",
    "group": "industry",
-   "published": "2026-12-04T23:00:00Z"
+   "published": "2026-12-04T23:03:15Z"
   },
   {
-   "title": "Pedal to the Metal: Erickson Senior Living Advances $4B Development Plan",
-   "link": "https://seniorhousingnews.com/2026/12/07/pedal-to-the-metal-erickson-senior-living-fires-up-4b-development-plan/",
+   "title": "Movers and Shakers: Acts Announces Leadership Changes; Former Welltower Leader Joins Senwell",
+   "link": "https://seniorhousingnews.com/2026/12/08/movers-and-shakers-acts-announces-leadership-changes-former-welltower-executive-joins-senwell/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-07T20:18:04Z"
+   "published": "2026-12-08T21:09:22Z"
   },
   {
    "title": "Beyond A Fast ‘Yes’: LifeCare’s Approach To Home Health Referrals",
@@ -189,27 +210,6 @@
    "source": "Home Health Care News",
    "group": "industry",
    "published": "2026-12-04T21:37:17Z"
-  },
-  {
-   "title": "‘Dynamic, Exciting, Optimistic Time’: Omega, Cascadia and Sage Execs on the Nursing Home Market and Payer Mindset",
-   "link": "https://skillednursingnews.com/2026/12/dynamic-exciting-optimistic-time-omega-cascadia-and-sage-execs-on-the-nursing-home-market-and-payer-mindset/",
-   "source": "Skilled Nursing News",
-   "group": "industry",
-   "published": "2026-12-01T23:00:00Z"
-  },
-  {
-   "title": "Sienna to Buy 5 Properties in Quebec for $399M, Growing Holdings By 20%",
-   "link": "https://seniorhousingnews.com/2026/12/07/sienna-to-buy-5-properties-in-quebec-for-399m-growing-holdings-by-20/",
-   "source": "Senior Housing News",
-   "group": "industry",
-   "published": "2026-12-07T19:33:12Z"
-  },
-  {
-   "title": "VA Boosts 2027 Rates: Griswold, Visiting Angels And Right at Home Eye Growth",
-   "link": "https://homehealthcarenews.com/2026/12/va-boosts-2027-rates-griswold-visiting-angels-and-right-at-home-eye-growth/",
-   "source": "Home Health Care News",
-   "group": "industry",
-   "published": "2026-12-04T21:18:45Z"
   }
  ],
  "regulatory": [
@@ -228,11 +228,11 @@
    "published": "2026-12-10T20:26:58Z"
   },
   {
-   "title": "How Home Health Providers Can Grow Under CMS’ Extended Home Health Moratorium",
-   "link": "https://homehealthcarenews.com/2026/12/how-home-health-providers-can-grow-under-cms-extended-home-health-moratorium/",
+   "title": "Potential Government Shutdown Puts At-Home Care Providers’ Compliance At Risk",
+   "link": "https://homehealthcarenews.com/2026/12/potential-government-shutdown-puts-at-home-care-providers-compliance-guidance-at-risk/",
    "source": "Home Health Care News",
    "group": "industry",
-   "published": "2026-12-09T21:50:39Z"
+   "published": "2026-12-11T23:03:28Z"
   },
   {
    "title": "HHS Announces $47 Million in MAHA ELEVATE Awards to 15 Organizations to Test Chronic Disease Prevention Approaches in Medicare",
@@ -240,13 +240,6 @@
    "source": "CMS Newsroom",
    "group": "regulatory",
    "published": "2026-11-23T21:33:22Z"
-  },
-  {
-   "title": "Box Elder man sentenced for beating and strangling a woman on Blackfeet Indian Reservation",
-   "link": "https://www.justice.gov/usao-mt/pr/box-elder-man-sentenced-beating-and-strangling-woman-blackfeet-indian-reservation",
-   "source": "U.S. Department of Justice",
-   "group": "regulatory",
-   "published": "2026-12-10T12:00:00Z"
   },
   {
    "title": "As States Push Minimum Staffing Standards, One Regional Operator Invests $35M into Workforce Program",
@@ -263,18 +256,11 @@
    "published": "2026-12-08T21:21:52Z"
   },
   {
-   "title": "HHS Awards $20.1 Million For Home- and Community-Based Dementia Care",
-   "link": "https://homehealthcarenews.com/2026/12/hhs-awards-20-1-million-for-home-and-community-based-dementia-care/",
+   "title": "How Home Health Providers Can Grow Under CMS’ Extended Home Health Moratorium",
+   "link": "https://homehealthcarenews.com/2026/12/how-home-health-providers-can-grow-under-cms-extended-home-health-moratorium/",
    "source": "Home Health Care News",
    "group": "industry",
-   "published": "2026-12-08T21:25:45Z"
-  },
-  {
-   "title": "CMS Proposes Reforms to Strengthen Competition, Elevate Care Quality, and Expand Beneficiary Choice in Medicare Advantage",
-   "link": "https://www.cms.gov/newsroom/press-releases/cms-proposes-reforms-strengthen-competition-elevate-care-quality-expand-beneficiary-choice-medicare",
-   "source": "CMS Newsroom",
-   "group": "regulatory",
-   "published": "2026-11-20T22:33:12Z"
+   "published": "2026-12-09T21:50:39Z"
   },
   {
    "title": "‘Little Opportunity to Prepare’: Star Ratings Could Take a Hit from CMS’ Updates to MDS Nursing Home Quality Measures",
@@ -284,6 +270,13 @@
    "published": "2026-12-02T23:00:00Z"
   },
   {
+   "title": "HHS Awards $20.1 Million For Home- and Community-Based Dementia Care",
+   "link": "https://homehealthcarenews.com/2026/12/hhs-awards-20-1-million-for-home-and-community-based-dementia-care/",
+   "source": "Home Health Care News",
+   "group": "industry",
+   "published": "2026-12-08T21:25:45Z"
+  },
+  {
    "title": "What CMS’ CRUSH Proposed Fraud Rule Means For Home Health",
    "link": "https://homehealthcarenews.com/2026/12/what-cms-crush-proposed-fraud-rule-means-for-home-health/",
    "source": "Home Health Care News",
@@ -291,25 +284,11 @@
    "published": "2026-12-08T20:43:56Z"
   },
   {
-   "title": "Contract Year 2028 Policy and Technical Changes to the Medicare Advantage Program, Medicare Prescription Drug Benefit Program, and Medicare Cost Plan Program (CMS-4214-P2)",
-   "link": "https://www.cms.gov/newsroom/fact-sheets/contract-year-2028-policy-technical-changes-medicare-advantage-program-medicare-prescription-drug",
-   "source": "CMS Newsroom",
-   "group": "regulatory",
-   "published": "2026-11-20T22:23:31Z"
-  },
-  {
    "title": "Court Upholds Enhabit, Encompass Health’s Right To 43% Of VitalCaring Distributions",
    "link": "https://homehealthcarenews.com/2026/12/court-upholds-enhabit-encompass-healths-right-to-43-of-vitalcaring-distributions/",
    "source": "Home Health Care News",
    "group": "industry",
    "published": "2026-12-07T20:46:01Z"
-  },
-  {
-   "title": "CMS CRUSH Proposed Rule Aims to Reap Nearly $90 Billion for Taxpayers in Savings by Targeting Fraud Across Medicare, Medicaid/CHIP, and the Marketplace",
-   "link": "https://www.cms.gov/newsroom/press-releases/cms-crush-proposed-rule-aims-reap-nearly-90-billion-taxpayers-savings-targeting-fraud-across",
-   "source": "CMS Newsroom",
-   "group": "regulatory",
-   "published": "2026-11-20T17:17:04Z"
   }
  ]
 }
