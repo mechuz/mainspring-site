@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-16T04:18:54Z",
+ "fetched_at": "2026-12-16T19:26:56Z",
  "sources": [
   {
    "name": "Skilled Nursing News",
@@ -36,10 +36,9 @@
   {
    "name": "U.S. Department of Justice",
    "url": "https://www.justice.gov/news/rss?type=press_release",
-   "ok": true,
+   "ok": false,
    "count": 0,
-   "error": "",
-   "group": "regulatory"
+   "error": "HTTPError: HTTP Error 401: Unauthorized"
   }
  ],
  "items": [
