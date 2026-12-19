@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-18T15:45:24Z",
+ "fetched_at": "2026-12-19T14:58:38Z",
  "sources": [
   {
    "name": "Skilled Nursing News",
@@ -37,12 +37,33 @@
    "name": "U.S. Department of Justice",
    "url": "https://www.justice.gov/news/rss?type=press_release",
    "ok": true,
-   "count": 0,
+   "count": 1,
    "error": "",
    "group": "regulatory"
   }
  ],
  "items": [
+  {
+   "title": "Rising Acuity, More Complex Operations Makes Staffing, Leadership Top of Mind for Nursing Home Industry",
+   "link": "https://skillednursingnews.com/2026/12/rising-acuity-more-complex-operations-makes-staffing-leadership-top-of-mind-for-nursing-home-industry/",
+   "source": "Skilled Nursing News",
+   "group": "industry",
+   "published": "2026-12-18T22:54:38Z"
+  },
+  {
+   "title": "Movers and Shakers: National Development Promotes Managing Partner; Westminster Creates Position to Expand Services",
+   "link": "https://seniorhousingnews.com/2026/12/18/movers-and-shakers-national-development-promotes-managing-partner-westminster-creates-position-to-expand-services/",
+   "source": "Senior Housing News",
+   "group": "industry",
+   "published": "2026-12-18T20:50:13Z"
+  },
+  {
+   "title": "What At-Home Care Needs In 2027: MA Transparency And A Home Care Benefit",
+   "link": "https://homehealthcarenews.com/2026/12/what-at-home-care-needs-in-2027-ma-transparency-and-a-home-care-benefit/",
+   "source": "Home Health Care News",
+   "group": "industry",
+   "published": "2026-12-18T21:28:22Z"
+  },
   {
    "title": "Four Key Areas of Health Bringing Wins to SNFs in 2027",
    "link": "https://skillednursingnews.com/2026/12/four-key-areas-of-health-bringing-wins-to-snfs-in-2027/",
@@ -51,11 +72,11 @@
    "published": "2026-12-17T18:50:33Z"
   },
   {
-   "title": "In the Pipeline: Benchmark Opens New Jersey Development; Episcopal Church Homes Plans $26M Community",
-   "link": "https://seniorhousingnews.com/2026/12/17/in-the-pipeline-benchmark-opens-new-jersey-development-episcopal-church-homes-plans-26m-community/",
+   "title": "More Senior Living Operators, Tech Vendors Seeking Collaboration, Transparency in Partnerships",
+   "link": "https://seniorhousingnews.com/2026/12/18/more-senior-living-operators-tech-vendors-seeking-collaboration-transparency-in-partnerships/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-17T22:18:53Z"
+   "published": "2026-12-18T19:19:05Z"
   },
   {
    "title": "Personal Home Care Is ‘Next Frontier’ Of Value-Based Care",
@@ -72,11 +93,11 @@
    "published": "2026-12-17T17:15:08Z"
   },
   {
-   "title": "Senior Living Industry Stuck Between a Rock and a Hard Place With Staffing, Margins",
-   "link": "https://seniorhousingnews.com/2026/12/17/senior-living-industry-stuck-between-a-rock-and-a-hard-place-with-staffing-margins/",
+   "title": "In the Pipeline: Benchmark Opens New Jersey Development; Episcopal Church Homes Plans $26M Community",
+   "link": "https://seniorhousingnews.com/2026/12/17/in-the-pipeline-benchmark-opens-new-jersey-development-episcopal-church-homes-plans-26m-community/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-17T20:08:56Z"
+   "published": "2026-12-17T22:18:53Z"
   },
   {
    "title": "DataMEDS AI Eyes At-Home Care Growth With Proposed $150M MD Healthcare Deal",
@@ -93,11 +114,11 @@
    "published": "2026-12-15T22:50:00Z"
   },
   {
-   "title": "Executive Perspectives: Terra Vicario, Chief Client Officer, Viventium",
-   "link": "https://seniorhousingnews.com/2026/12/17/executive-perspectives-terra-vicario-chief-client-officer-viventium/",
+   "title": "Senior Living Industry Stuck Between a Rock and a Hard Place With Staffing, Margins",
+   "link": "https://seniorhousingnews.com/2026/12/17/senior-living-industry-stuck-between-a-rock-and-a-hard-place-with-staffing-margins/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-17T18:33:15Z"
+   "published": "2026-12-17T20:08:56Z"
   },
   {
    "title": "VITAS CMO: The Keys To Strong Home Health-Hospice Partnerships",
@@ -114,11 +135,11 @@
    "published": "2026-12-14T23:00:00Z"
   },
   {
-   "title": "New Website Gives Senior Living Prospects AI Tools to Power Their Search",
-   "link": "https://seniorhousingnews.com/2026/12/16/new-website-gives-senior-living-prospects-ai-tools-to-power-their-search/",
+   "title": "Executive Perspectives: Terra Vicario, Chief Client Officer, Viventium",
+   "link": "https://seniorhousingnews.com/2026/12/17/executive-perspectives-terra-vicario-chief-client-officer-viventium/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-16T21:52:08Z"
+   "published": "2026-12-17T18:33:15Z"
   },
   {
    "title": "Intermountain Health’s Approach To Bringing Care Closer To Rural Patients",
@@ -135,11 +156,11 @@
    "published": "2026-12-14T23:00:00Z"
   },
   {
-   "title": "Former Ecumen Leader Kendrick Returns as President, CEO",
-   "link": "https://seniorhousingnews.com/2026/12/16/former-ecumen-leader-kendrick-returns-as-president-ceo/",
+   "title": "New Website Gives Senior Living Prospects AI Tools to Power Their Search",
+   "link": "https://seniorhousingnews.com/2026/12/16/new-website-gives-senior-living-prospects-ai-tools-to-power-their-search/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-16T21:50:57Z"
+   "published": "2026-12-16T21:52:08Z"
   },
   {
    "title": "Seniors Helping Seniors Receives Strategic Investment From Princeton Equity Group",
@@ -156,11 +177,11 @@
    "published": "2026-12-11T23:00:00Z"
   },
   {
-   "title": "Senior Living Providers Balance Independent Living Staffing Costs With Rising Resident Expectations",
-   "link": "https://seniorhousingnews.com/2026/12/16/senior-living-providers-balance-independent-living-staffing-costs-with-rising-resident-expectations/",
+   "title": "Former Ecumen Leader Kendrick Returns as President, CEO",
+   "link": "https://seniorhousingnews.com/2026/12/16/former-ecumen-leader-kendrick-returns-as-president-ceo/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-16T20:50:17Z"
+   "published": "2026-12-16T21:50:57Z"
   },
   {
    "title": "Current Health Secures $17M Following Founder’s Buyback From Best Buy",
@@ -177,11 +198,11 @@
    "published": "2026-12-11T23:00:00Z"
   },
   {
-   "title": "‘Time to Build’: Acts Retirement to Restart Growth Via Development as Demand Swells",
-   "link": "https://seniorhousingnews.com/2026/12/15/time-to-build-acts-retirement-to-restart-growth-via-development-as-demand-swells/",
+   "title": "Senior Living Providers Balance Independent Living Staffing Costs With Rising Resident Expectations",
+   "link": "https://seniorhousingnews.com/2026/12/16/senior-living-providers-balance-independent-living-staffing-costs-with-rising-resident-expectations/",
    "source": "Senior Housing News",
    "group": "industry",
-   "published": "2026-12-15T22:24:24Z"
+   "published": "2026-12-16T20:50:17Z"
   },
   {
    "title": "MedPAC Considers Another 7% Home Health Payment Cut As Margins Remain High",
@@ -189,33 +210,47 @@
    "source": "Home Health Care News",
    "group": "industry",
    "published": "2026-12-14T21:08:33Z"
-  },
-  {
-   "title": "AHCA Report Highlights 39 State-Level Nursing Home Workforce Initiatives, Solutions to Staff Shortage",
-   "link": "https://skillednursingnews.com/2026/12/ahca-report-highlights-39-state-level-nursing-home-workforce-initiatives-solutions-to-staff-shortage/",
-   "source": "Skilled Nursing News",
-   "group": "industry",
-   "published": "2026-12-09T23:00:00Z"
-  },
-  {
-   "title": "Assisted Living, Memory Care Operators Raising Rates at Slower Pace in 3Q",
-   "link": "https://seniorhousingnews.com/2026/12/15/assisted-living-memory-care-operators-raising-rates-at-slower-pace-in-3q/",
-   "source": "Senior Housing News",
-   "group": "industry",
-   "published": "2026-12-15T22:13:40Z"
-  },
-  {
-   "title": "Inside VNS Health’s Home Health Nursing Pipeline",
-   "link": "https://homehealthcarenews.com/2026/12/inside-vns-healths-home-health-nursing-pipeline/",
-   "source": "Home Health Care News",
-   "group": "industry",
-   "published": "2026-12-14T20:57:06Z"
   }
  ],
  "regulatory": [
   {
    "title": "Nursing Home Compliance in 2027: CMS Audits, PEPPER Reports and Reimbursement Changes",
    "link": "https://skillednursingnews.com/2026/12/nursing-home-compliance-in-2027-cms-audits-pepper-reports-and-reimbursement-changes/",
+   "source": "Skilled Nursing News",
+   "group": "industry",
+   "published": "2026-12-16T23:00:00Z"
+  },
+  {
+   "title": "Survey: 75% of Assisted Living Residents Don’t Always Get the Care They Need",
+   "link": "https://seniorhousingnews.com/2026/12/18/survey-75-of-assisted-living-residents-dont-always-get-the-care-they-need/",
+   "source": "Senior Housing News",
+   "group": "industry",
+   "published": "2026-12-18T20:55:04Z"
+  },
+  {
+   "title": "California AG Sues Trump Admin Over $2.26B Medicaid Funding Freeze Targeting In-Home Care",
+   "link": "https://homehealthcarenews.com/2026/12/california-ag-sues-trump-admin-over-2-26b-medicaid-funding-freeze-targeting-in-home-care/",
+   "source": "Home Health Care News",
+   "group": "industry",
+   "published": "2026-12-18T20:16:57Z"
+  },
+  {
+   "title": "Medicare Drug Price Negotiation Program: Final Guidance for Manufacturer Effectuation of the Maximum Fair Price in 2028",
+   "link": "https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-final-guidance-manufacturer-effectuation-maximum-fair-price",
+   "source": "CMS Newsroom",
+   "group": "regulatory",
+   "published": "2026-12-17T21:06:07Z"
+  },
+  {
+   "title": "Los Angeles Woman Pleads Guilty to $9M Laboratory Testing Fraud Targeting Medicare",
+   "link": "https://www.justice.gov/opa/pr/los-angeles-woman-pleads-guilty-9m-laboratory-testing-fraud-targeting-medicare",
+   "source": "U.S. Department of Justice",
+   "group": "regulatory",
+   "published": "2026-12-18T12:00:00Z"
+  },
+  {
+   "title": "Proposed Settlement Would Require Annual Nursing Home Surveys in State, Faster Complaint Investigations",
+   "link": "https://skillednursingnews.com/2026/12/proposed-settlement-would-require-annual-nursing-home-surveys-in-state-faster-complaint-investigations/",
    "source": "Skilled Nursing News",
    "group": "industry",
    "published": "2026-12-16T23:00:00Z"
@@ -228,18 +263,11 @@
    "published": "2026-12-16T21:14:17Z"
   },
   {
-   "title": "Medicare Drug Price Negotiation Program: Final Guidance for Manufacturer Effectuation of the Maximum Fair Price in 2028",
-   "link": "https://www.cms.gov/newsroom/fact-sheets/medicare-drug-price-negotiation-program-final-guidance-manufacturer-effectuation-maximum-fair-price",
-   "source": "CMS Newsroom",
-   "group": "regulatory",
-   "published": "2026-12-17T21:06:07Z"
-  },
-  {
-   "title": "Proposed Settlement Would Require Annual Nursing Home Surveys in State, Faster Complaint Investigations",
-   "link": "https://skillednursingnews.com/2026/12/proposed-settlement-would-require-annual-nursing-home-surveys-in-state-faster-complaint-investigations/",
+   "title": "Positives for Nursing Homes in Bipartisan Bill Headed to Senate: Prior Auth Provisions, Offsets for Physician Pay Cuts",
+   "link": "https://skillednursingnews.com/2026/12/positives-for-nursing-homes-in-bipartisan-bill-headed-to-senate-prior-auth-provisions-offsets-for-physician-pay-cuts/",
    "source": "Skilled Nursing News",
    "group": "industry",
-   "published": "2026-12-16T23:00:00Z"
+   "published": "2026-12-15T23:00:00Z"
   },
   {
    "title": "Potential Government Shutdown Puts At-Home Care Providers’ Compliance At Risk",
@@ -249,32 +277,11 @@
    "published": "2026-12-11T23:03:28Z"
   },
   {
-   "title": "Positives for Nursing Homes in Bipartisan Bill Headed to Senate: Prior Auth Provisions, Offsets for Physician Pay Cuts",
-   "link": "https://skillednursingnews.com/2026/12/positives-for-nursing-homes-in-bipartisan-bill-headed-to-senate-prior-auth-provisions-offsets-for-physician-pay-cuts/",
-   "source": "Skilled Nursing News",
-   "group": "industry",
-   "published": "2026-12-15T23:00:00Z"
-  },
-  {
    "title": "How Home Health Providers Can Grow Under CMS’ Extended Home Health Moratorium",
    "link": "https://homehealthcarenews.com/2026/12/how-home-health-providers-can-grow-under-cms-extended-home-health-moratorium/",
    "source": "Home Health Care News",
    "group": "industry",
    "published": "2026-12-09T21:50:39Z"
-  },
-  {
-   "title": "‘Finish the Job’: Nursing Home Industry Lauds MA Prior Authorization Reform as it Heads to Senate",
-   "link": "https://skillednursingnews.com/2026/12/finish-the-job-nursing-home-industry-lauds-ma-prior-authorization-reform-as-it-heads-to-senate/",
-   "source": "Skilled Nursing News",
-   "group": "industry",
-   "published": "2026-12-07T22:38:19Z"
-  },
-  {
-   "title": "HHS Awards $20.1 Million For Home- and Community-Based Dementia Care",
-   "link": "https://homehealthcarenews.com/2026/12/hhs-awards-20-1-million-for-home-and-community-based-dementia-care/",
-   "source": "Home Health Care News",
-   "group": "industry",
-   "published": "2026-12-08T21:25:45Z"
   }
  ]
 }
