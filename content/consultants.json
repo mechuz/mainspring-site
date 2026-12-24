@@ -12,13 +12,13 @@
     "settings": ["Skilled nursing", "Assisted living", "Memory care", "CCRC"],
     "years": 16,
     "modes": ["video", "phone", "in-person"],
-    "bio": "Sixteen years running skilled nursing, assisted living and memory care as administrator, executive director and CEO. Licensed NHA. Leads survey, leadership and state-mandated engagements.",
+    "bio": "Sixteen years running skilled nursing, assisted living, memory care and CCRC operations as administrator, executive director and CEO. Licensed NHA. Grew one facility's census from 35 to 85 with a zero-deficiency survey, cleared an immediate jeopardy revisit, and eliminated agency staffing at two communities. Leads survey, leadership and state-mandated engagements.",
     "experience": [
       {"role": "Managing Director, Operations and Compliance", "org": "Mainspring Healthcare Partners", "when": "Current"},
       {"role": "CEO, executive director and licensed administrator", "org": "Skilled nursing, assisted living and memory care communities", "when": "16 years"}
     ],
     "good_for": ["A survey that went badly and a plan of correction due", "An administrator or executive director seat that is empty", "A state agency or court that needs a temporary manager", "Census and operations that have slipped at the same time"],
-    "education": [],
+    "education": ["Bachelor of Science, Project Management"],
     "featured": true,
     "consent_to_publish": true,
     "published": true
@@ -44,6 +44,57 @@
     ],
     "good_for": ["A budget that does not hold and nobody can say why", "Payroll, agency or vendor numbers that do not reconcile", "A buyer or lender who needs the operations underwritten", "A renovation or capital project that needs a real budget"],
     "education": [],
+    "featured": true,
+    "consent_to_publish": true,
+    "published": true
+  },
+  {
+    "slug": "max-echuz",
+    "name": "Max Echuz",
+    "title": "Partner, Senior Living Operations and Real Estate",
+    "category": "finance",
+    "role": "Finance / Restructuring",
+    "headline": "Senior living owner-operator and 20-year real estate finance executive. Underwriting, due diligence and capital for buyers, lenders and owners.",
+    "credentials": ["Owner-operator, AL & memory care", "NYS real estate license"],
+    "states": ["NY", "TN", "Multi-state"],
+    "specialties": ["Due diligence & underwriting", "Restructuring", "Budgeting & financial analysis", "Census growth", "Capital projects"],
+    "settings": ["Assisted living", "Memory care", "CCRC", "Portfolio"],
+    "years": 20,
+    "modes": ["video", "phone", "in-person"],
+    "bio": "CEO of The Pointe at Kirby Gate, an assisted living and memory care community in Memphis, leading its turnaround as owner-operator. Earlier, senior asset manager of a multi-billion-dollar portfolio at Arbor Realty Trust; more than $100 million of debt placed. Leads underwriting, due diligence and capital work.",
+    "experience": [
+      {"role": "Partner", "org": "Mainspring Healthcare Partners", "when": "Current"},
+      {"role": "Chief Executive Officer", "org": "The Pointe at Kirby Gate, Memphis (AL & memory care)", "when": "2025 to present"},
+      {"role": "Managing Principal", "org": "Real estate advisory, restructuring and development", "when": "2015 to present"},
+      {"role": "Senior Asset Manager, Portfolio Management", "org": "Arbor Realty Trust", "when": "2013 to 2014"}
+    ],
+    "good_for": ["A buyer or lender who needs the operations underwritten", "An acquisition with an operator staying in place", "A distressed community that needs an owner's eye on staffing and census", "A recapitalization that needs a credible business plan"],
+    "education": ["Touro College, Finance and Business Management"],
+    "featured": true,
+    "consent_to_publish": true,
+    "published": true
+  },
+  {
+    "slug": "quincharolette-strickland",
+    "name": "Quincharolette Strickland, RN",
+    "title": "Clinical Director of Nursing",
+    "category": "clinical",
+    "role": "Director of Nursing",
+    "headline": "Registered nurse and director of nursing with 20 years in long-term care and skilled nursing.",
+    "credentials": ["Registered Nurse, ADN", "RAC-certified MDS"],
+    "states": ["TN"],
+    "specialties": ["Clinical operations", "Survey remediation", "MDS & reimbursement", "Quality", "Staff education"],
+    "settings": ["Skilled nursing", "Assisted living", "Memory care"],
+    "years": 20,
+    "modes": ["video", "phone", "in-person"],
+    "bio": "Twenty years of nursing as charge nurse, RAC-certified MDS coordinator and director of nursing. Leads the clinical side of Mainspring engagements: assessment, survey readiness, plans of correction and staff education.",
+    "experience": [
+      {"role": "Clinical Director of Nursing", "org": "Mainspring Healthcare Partners", "when": "Current"},
+      {"role": "Director of Nursing", "org": "Skilled nursing and rehabilitation, Memphis", "when": "Current"},
+      {"role": "RAC-certified MDS Coordinator; Charge Nurse", "org": "Long-term care", "when": "Earlier career"}
+    ],
+    "good_for": ["A survey with clinical citations and a plan of correction due", "Clinical due diligence ahead of an acquisition", "A director of nursing seat that is empty", "MDS accuracy and clinical reimbursement"],
+    "education": ["Associate Degree in Nursing"],
     "featured": true,
     "consent_to_publish": true,
     "published": true
