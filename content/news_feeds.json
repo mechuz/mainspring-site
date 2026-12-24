@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-23T16:36:56Z",
+ "fetched_at": "2026-12-24T16:29:20Z",
  "sources": [
   {
    "name": "Skilled Nursing News",
@@ -37,12 +37,33 @@
    "name": "U.S. Department of Justice",
    "url": "https://www.justice.gov/news/rss?type=press_release",
    "ok": true,
-   "count": 3,
+   "count": 1,
    "error": "",
    "group": "regulatory"
   }
  ],
  "items": [
+  {
+   "title": "Skilled Nursing Dealbook: 2 CommuniCare-affiliated Nursing Homes Sell for $66.1M; Welltower acquires Delaware facility for $63.2M",
+   "link": "https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-2-communicare-affiliated-nursing-homes-sell-for-66-1m-welltower-acquires-delaware-facility-for-63-2m/",
+   "source": "Skilled Nursing News",
+   "group": "industry",
+   "published": "2026-12-23T23:00:00Z"
+  },
+  {
+   "title": "9 Quotes That Defined Senior Living in 2026, Set the Stage for 2027",
+   "link": "https://seniorhousingnews.com/2026/12/23/9-quotes-that-defined-senior-living-in-2026-set-the-stage-for-2027/",
+   "source": "Senior Housing News",
+   "group": "industry",
+   "published": "2026-12-23T17:05:11Z"
+  },
+  {
+   "title": "2026’s Hidden Gem Stories: MA Partnerships, AI Change Management",
+   "link": "https://homehealthcarenews.com/2026/12/2026s-hidden-gem-stories-ma-partnerships-ai-change-management/",
+   "source": "Home Health Care News",
+   "group": "industry",
+   "published": "2026-12-23T14:53:29Z"
+  },
   {
    "title": "Skilled Nursing Dealbook: 5 Nursing Homes Change Hands for $63M, Strawberry Fields Adds Indiana SNF",
    "link": "https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-5-nursing-homes-change-hands-for-63-strawberry-fields-adds-indiana-snf/",
@@ -58,11 +79,11 @@
    "published": "2026-12-22T22:12:01Z"
   },
   {
-   "title": "2026’s Hidden Gem Stories: MA Partnerships, AI Change Management",
-   "link": "https://homehealthcarenews.com/2026/12/2026s-hidden-gem-stories-ma-partnerships-ai-change-management/",
+   "title": "Private Equity And Strategic Bets: The Top 5 Home-Based Care Deals Of 2026",
+   "link": "https://homehealthcarenews.com/2026/12/private-equity-and-strategic-bets-the-top-5-home-based-care-deals-of-2026/",
    "source": "Home Health Care News",
    "group": "industry",
-   "published": "2026-12-23T14:53:29Z"
+   "published": "2026-12-22T20:53:29Z"
   },
   {
    "title": "LeadingAge Names David Gehm Interim CEO, Extends National Search",
@@ -79,11 +100,11 @@
    "published": "2026-12-22T20:56:49Z"
   },
   {
-   "title": "Private Equity And Strategic Bets: The Top 5 Home-Based Care Deals Of 2026",
-   "link": "https://homehealthcarenews.com/2026/12/private-equity-and-strategic-bets-the-top-5-home-based-care-deals-of-2026/",
+   "title": "What At-Home Care Needs In 2027: MA Transparency And A Home Care Benefit",
+   "link": "https://homehealthcarenews.com/2026/12/what-at-home-care-needs-in-2027-ma-transparency-and-a-home-care-benefit/",
    "source": "Home Health Care News",
    "group": "industry",
-   "published": "2026-12-22T20:53:29Z"
+   "published": "2026-12-18T21:28:22Z"
   },
   {
    "title": "Final Deadline For 2026 Frontline Honors Awards Is Near",
@@ -100,11 +121,11 @@
    "published": "2026-12-21T21:17:37Z"
   },
   {
-   "title": "What At-Home Care Needs In 2027: MA Transparency And A Home Care Benefit",
-   "link": "https://homehealthcarenews.com/2026/12/what-at-home-care-needs-in-2027-ma-transparency-and-a-home-care-benefit/",
+   "title": "Personal Home Care Is ‘Next Frontier’ Of Value-Based Care",
+   "link": "https://homehealthcarenews.com/2026/12/personal-home-care-is-next-frontier-of-value-based-care/",
    "source": "Home Health Care News",
    "group": "industry",
-   "published": "2026-12-18T21:28:22Z"
+   "published": "2026-12-17T21:50:01Z"
   },
   {
    "title": "Rising Acuity, More Complex Operations Makes Staffing, Leadership Top of Mind for Nursing Home Industry",
@@ -121,11 +142,11 @@
    "published": "2026-12-21T19:54:19Z"
   },
   {
-   "title": "Personal Home Care Is ‘Next Frontier’ Of Value-Based Care",
-   "link": "https://homehealthcarenews.com/2026/12/personal-home-care-is-next-frontier-of-value-based-care/",
+   "title": "DataMEDS AI Eyes At-Home Care Growth With Proposed $150M MD Healthcare Deal",
+   "link": "https://homehealthcarenews.com/2026/12/datameds-ai-eyes-at-home-care-growth-with-proposed-150m-md-healthcare-deal/",
    "source": "Home Health Care News",
    "group": "industry",
-   "published": "2026-12-17T21:50:01Z"
+   "published": "2026-12-17T20:58:18Z"
   },
   {
    "title": "Four Key Areas of Health Bringing Wins to SNFs in 2027",
@@ -142,11 +163,11 @@
    "published": "2026-12-18T20:50:13Z"
   },
   {
-   "title": "DataMEDS AI Eyes At-Home Care Growth With Proposed $150M MD Healthcare Deal",
-   "link": "https://homehealthcarenews.com/2026/12/datameds-ai-eyes-at-home-care-growth-with-proposed-150m-md-healthcare-deal/",
+   "title": "VITAS CMO: The Keys To Strong Home Health-Hospice Partnerships",
+   "link": "https://homehealthcarenews.com/2026/12/vitas-cmo-the-keys-to-strong-home-health-hospice-partnerships/",
    "source": "Home Health Care News",
    "group": "industry",
-   "published": "2026-12-17T20:58:18Z"
+   "published": "2026-12-16T21:40:12Z"
   },
   {
    "title": "Arrowfly Announces Winners of 2026 Aspect Marketing & Advertising Awards",
@@ -163,11 +184,11 @@
    "published": "2026-12-18T19:19:05Z"
   },
   {
-   "title": "VITAS CMO: The Keys To Strong Home Health-Hospice Partnerships",
-   "link": "https://homehealthcarenews.com/2026/12/vitas-cmo-the-keys-to-strong-home-health-hospice-partnerships/",
+   "title": "Intermountain Health’s Approach To Bringing Care Closer To Rural Patients",
+   "link": "https://homehealthcarenews.com/2026/12/intermountain-healths-approach-to-bringing-care-closer-to-rural-patients/",
    "source": "Home Health Care News",
    "group": "industry",
-   "published": "2026-12-16T21:40:12Z"
+   "published": "2026-12-15T22:07:06Z"
   },
   {
    "title": "CEO Neil Pruitt on PruittHealth’s Growth Strategy, Higher-Acuity Care, Private Rooms and New Service Lines in 2027",
@@ -184,27 +205,6 @@
    "published": "2026-12-17T22:18:53Z"
   },
   {
-   "title": "Intermountain Health’s Approach To Bringing Care Closer To Rural Patients",
-   "link": "https://homehealthcarenews.com/2026/12/intermountain-healths-approach-to-bringing-care-closer-to-rural-patients/",
-   "source": "Home Health Care News",
-   "group": "industry",
-   "published": "2026-12-15T22:07:06Z"
-  },
-  {
-   "title": "Skilled Nursing Dealbook: 4 Former CommuniCare Nursing Homes Sell for $78.2M; 3-Facility Massachusetts Portfolio Changes Hands",
-   "link": "https://skillednursingnews.com/2026/12/skilled-nursing-dealbook-4-communicare-nursing-homes-sell-for-78-2m-3-facility-massachusetts-portfolio-changes-hands/",
-   "source": "Skilled Nursing News",
-   "group": "industry",
-   "published": "2026-12-14T23:00:00Z"
-  },
-  {
-   "title": "Senior Living Industry Stuck Between a Rock and a Hard Place With Staffing, Margins",
-   "link": "https://seniorhousingnews.com/2026/12/17/senior-living-industry-stuck-between-a-rock-and-a-hard-place-with-staffing-margins/",
-   "source": "Senior Housing News",
-   "group": "industry",
-   "published": "2026-12-17T20:08:56Z"
-  },
-  {
    "title": "Seniors Helping Seniors Receives Strategic Investment From Princeton Equity Group",
    "link": "https://homehealthcarenews.com/2026/12/seniors-helping-seniors-receives-strategic-investment-from-princeton-equity-group/",
    "source": "Home Health Care News",
@@ -214,11 +214,11 @@
  ],
  "regulatory": [
   {
-   "title": "Alternative Payment Models Contribute to Lower Use of Nursing Home Care by Medicare Beneficiaries",
-   "link": "https://skillednursingnews.com/2026/12/alternative-payment-models-contribute-to-lower-use-of-nursing-home-care-by-medicare-beneficiaries/",
+   "title": "Is Your Facility PBJ-Ready? 7 Steps to Take Before a Quarter Closes",
+   "link": "https://skillednursingnews.com/2026/12/is-your-facility-pbj-ready-7-steps-to-take-before-a-quarter-closes/",
    "source": "Skilled Nursing News",
    "group": "industry",
-   "published": "2026-12-22T23:00:00Z"
+   "published": "2026-12-24T15:35:43Z"
   },
   {
    "title": "75% of Assisted Living Residents In Survey Say They Don’t Always Get the Care They Need",
@@ -242,18 +242,18 @@
    "published": "2026-12-17T21:06:07Z"
   },
   {
-   "title": "Indian national sentenced for elderly fraud scheme while in prison",
-   "link": "https://www.justice.gov/usao-sdtx/pr/indian-national-sentenced-elderly-fraud-scheme-while-prison",
+   "title": "Minnesota Man Pleads Guilty to $3.4 Million Conspiracy to Defraud Medicaid Housing Services Program",
+   "link": "https://www.justice.gov/usao-mn/pr/minnesota-man-pleads-guilty-34-million-conspiracy-defraud-medicaid-housing-services",
    "source": "U.S. Department of Justice",
    "group": "regulatory",
    "published": "2026-12-23T12:00:00Z"
   },
   {
-   "title": "‘Tremendous Victory’: Senate Passes $12.5B Healthcare Bill Benefiting Nursing Homes, With Medicare Advantage Reforms, Physician Payment Relief",
-   "link": "https://skillednursingnews.com/2026/12/tremendous-victory-senate-passes-12-5b-healthcare-bill-benefiting-nursing-homes-with-medicare-advantage-reforms-physician-payment-relief/",
+   "title": "Alternative Payment Models Contribute to Lower Use of Nursing Home Care by Medicare Beneficiaries",
+   "link": "https://skillednursingnews.com/2026/12/alternative-payment-models-contribute-to-lower-use-of-nursing-home-care-by-medicare-beneficiaries/",
    "source": "Skilled Nursing News",
    "group": "industry",
-   "published": "2026-12-21T18:50:24Z"
+   "published": "2026-12-22T23:00:00Z"
   },
   {
    "title": "California AG Sues Trump Admin Over $2.26B Medicaid Funding Freeze Targeting In-Home Care",
@@ -263,18 +263,11 @@
    "published": "2026-12-18T20:16:57Z"
   },
   {
-   "title": "Three Philadelphia Men Indicted in Elder Fraud Scheme That Targeted More Than 150 Area Victims",
-   "link": "https://www.justice.gov/usao-edpa/pr/three-philadelphia-men-indicted-elder-fraud-scheme-targeted-more-150-area-victims",
-   "source": "U.S. Department of Justice",
-   "group": "regulatory",
-   "published": "2026-12-23T12:00:00Z"
-  },
-  {
-   "title": "Nursing Home Compliance in 2027: CMS Audits, PEPPER Reports and Reimbursement Changes",
-   "link": "https://skillednursingnews.com/2026/12/nursing-home-compliance-in-2027-cms-audits-pepper-reports-and-reimbursement-changes/",
+   "title": "‘Tremendous Victory’: Senate Passes $12.5B Healthcare Bill Benefiting Nursing Homes, With Medicare Advantage Reforms, Physician Payment Relief",
+   "link": "https://skillednursingnews.com/2026/12/tremendous-victory-senate-passes-12-5b-healthcare-bill-benefiting-nursing-homes-with-medicare-advantage-reforms-physician-payment-relief/",
    "source": "Skilled Nursing News",
    "group": "industry",
-   "published": "2026-12-16T23:00:00Z"
+   "published": "2026-12-21T18:50:24Z"
   },
   {
    "title": "CenterWell Sets Sights On 100% Value-Based Reimbursement In Home Health",
@@ -284,15 +277,8 @@
    "published": "2026-12-16T21:14:17Z"
   },
   {
-   "title": "Minnesota Man Pleads Guilty to $3.4M Conspiracy to Defraud Medicaid Housing Services Program",
-   "link": "https://www.justice.gov/opa/pr/minnesota-man-pleads-guilty-34m-conspiracy-defraud-medicaid-housing-services-program",
-   "source": "U.S. Department of Justice",
-   "group": "regulatory",
-   "published": "2026-12-22T12:00:00Z"
-  },
-  {
-   "title": "Proposed Settlement Would Require Annual Nursing Home Surveys in State, Faster Complaint Investigations",
-   "link": "https://skillednursingnews.com/2026/12/proposed-settlement-would-require-annual-nursing-home-surveys-in-state-faster-complaint-investigations/",
+   "title": "Nursing Home Compliance in 2027: CMS Audits, PEPPER Reports and Reimbursement Changes",
+   "link": "https://skillednursingnews.com/2026/12/nursing-home-compliance-in-2027-cms-audits-pepper-reports-and-reimbursement-changes/",
    "source": "Skilled Nursing News",
    "group": "industry",
    "published": "2026-12-16T23:00:00Z"
@@ -303,6 +289,13 @@
    "source": "Home Health Care News",
    "group": "industry",
    "published": "2026-12-11T23:03:28Z"
+  },
+  {
+   "title": "Proposed Settlement Would Require Annual Nursing Home Surveys in State, Faster Complaint Investigations",
+   "link": "https://skillednursingnews.com/2026/12/proposed-settlement-would-require-annual-nursing-home-surveys-in-state-faster-complaint-investigations/",
+   "source": "Skilled Nursing News",
+   "group": "industry",
+   "published": "2026-12-16T23:00:00Z"
   },
   {
    "title": "Positives for Nursing Homes in Bipartisan Bill Headed to Senate: Prior Auth Provisions, Offsets for Physician Pay Cuts",
