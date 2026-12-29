@@ -424,7 +424,7 @@ def profile_page(c):
     title = f'{c["name"]} — {c.get("title", "Consultant")} | Mainspring Healthcare Partners'
     desc = c.get("headline") or c.get("bio", "")
     person = {"@context": "https://schema.org", "@type": "Person", "name": c["name"], "jobTitle": c.get("title", ""),
-              "worksFor": {"@type": "Organization", "name": "Mainspring Healthcare Partners", "url": SITE},
+              "worksFor": {"@type": "Organization", "@id": "https://mainspringhcp.com/#organization", "name": "Mainspring Healthcare Partners", "url": "https://mainspringhcp.com/", "logo": "https://mainspringhcp.com/assets/favicon.png", "email": "info@mainspringhcp.com", "sameAs": ["https://www.linkedin.com/company/mainspring-healthcare-partners/"]},
               "url": SITE + prof_url(c), "knowsAbout": c.get("specialties", [])}
     head = '<script type="application/ld+json">' + json.dumps(person).replace("</", "<\\/") + "</script>"
     years = (" · " + str(c["years"]) + " years") if c.get("years") else ""
