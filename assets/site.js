@@ -63,6 +63,7 @@
   var DOMAIN = ['mainspringhcp', 'com'].join('.');
   var TO = 'info' + '@' + DOMAIN;
   var RELAY = 'https://formsubmit.co/';
+  var HOOK = 'https://hooks.zapier.com/hooks/catch/27563206/0ZCdeGDo3SoRTZXm/';
   /* addresses are shielded in the HTML; put them back for people */
   document.querySelectorAll('[data-eml]').forEach(function (el) { el.textContent = el.getAttribute('data-eml') + '@' + DOMAIN; });
   document.querySelectorAll('[data-eml-href]').forEach(function (a) { a.setAttribute('href', 'mailto:' + a.getAttribute('data-eml-href') + '@' + DOMAIN + (a.getAttribute('data-eml-q') || '')); });
@@ -101,12 +102,14 @@
       mailtoFallback(form);
     };
     var timer = setTimeout(fail, 12000);
-    fetch(form.action.replace(RELAY, RELAY + 'ajax/'), {
+    var isBooking = /^BOOKING/.test((form.querySelector('[name="_subject"]') || {}).value || '');
+    var endpoint = isBooking && HOOK ? HOOK : form.action.replace(RELAY, RELAY + 'ajax/');
+    fetch(endpoint, {
       method: 'POST', body: new FormData(form), headers: { Accept: 'application/json' }
     }).then(function (r) { return r.json(); }).then(function (j) {
       clearTimeout(timer);
       if (done) return;
-      if (j && (j.success === 'true' || j.success === true)) { done = true; window.location.href = next; }
+      if (j && (j.success === 'true' || j.success === true || j.status === 'success')) { done = true; window.location.href = next; }
       else fail();
     }).catch(function () { clearTimeout(timer); fail(); });
   }
