@@ -20,13 +20,22 @@ jobs:
           import pathlib, sys
           pages = list(pathlib.Path("public").rglob("index.html")) + [pathlib.Path("public/404.html")]
           bad = []
+          checked = 0
+          redirects = 0
           for p in pages:
               s = p.read_text(encoding="utf-8")
+              is_redirect = "<title>Moved</title>" in s and 'http-equiv="refresh"' in s
+              if is_redirect:
+                  redirects += 1
+                  if "{{" in s:
+                      bad.append(f"{p}: unreplaced template token")
+                  continue
+              checked += 1
               if "{{" in s:
                   bad.append(f"{p}: unreplaced template token")
               if "<footer" not in s or "<header" not in s:
                   bad.append(f"{p}: missing chrome")
-          print(f"checked {len(pages)} pages")
+          print(f"checked {checked} pages, {redirects} redirects")
           if bad:
               print("\n".join(bad)); sys.exit(1)
           print("ok")

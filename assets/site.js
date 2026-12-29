@@ -53,7 +53,7 @@
 })();
 
 /* ---------------------------------------------------------------------------
-   Intake forms — same pattern as the Kirby Gate site.
+   Intake forms.
    Every form posts to FormSubmit. 1) Submit in the background through the AJAX
    endpoint and send the visitor to /thank-you/ ourselves. 2) If that fails
    (FormSubmit down, address not yet activated, no network) fall back to a
