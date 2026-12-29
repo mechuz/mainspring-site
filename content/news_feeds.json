@@ -1,5 +1,5 @@
 {
- "fetched_at": "2026-12-28T20:00:00Z",
+ "fetched_at": "2026-12-29T17:14:53Z",
  "sources": [
   {
    "name": "Skilled Nursing News",
@@ -37,12 +37,33 @@
    "name": "U.S. Department of Justice",
    "url": "https://www.justice.gov/news/rss?type=press_release",
    "ok": true,
-   "count": 1,
+   "count": 0,
    "error": "",
    "group": "regulatory"
   }
  ],
  "items": [
+  {
+   "title": "Nursing Home Stories That Flew Under the Radar in 2026",
+   "link": "https://skillednursingnews.com/2026/12/nursing-home-stories-that-flew-under-the-radar-in-2026/",
+   "source": "Skilled Nursing News",
+   "group": "industry",
+   "published": "2026-12-28T22:59:33Z"
+  },
+  {
+   "title": "Aegis Living President: Delivering Top-Flight Senior Living Hospitality Requires Consistent Execution",
+   "link": "https://seniorhousingnews.com/2026/12/28/aegis-living-president-delivering-top-flight-senior-living-hospitality-requires-consistent-execution/",
+   "source": "Senior Housing News",
+   "group": "industry",
+   "published": "2026-12-28T20:28:49Z"
+  },
+  {
+   "title": "How to Cover the Next Visit Without Always Calling the Same Nurse",
+   "link": "https://homehealthcarenews.com/2026/12/how-to-cover-the-next-visit-without-always-calling-the-same-nurse/",
+   "source": "Home Health Care News",
+   "group": "industry",
+   "published": "2026-12-29T15:21:02Z"
+  },
   {
    "title": "Voices: Greg Thompson, CEO, ITCS – WebClock",
    "link": "https://skillednursingnews.com/2026/12/voices-greg-thompson-ceo-itcs-webclock/",
@@ -189,27 +210,6 @@
    "source": "Home Health Care News",
    "group": "industry",
    "published": "2026-12-16T21:40:12Z"
-  },
-  {
-   "title": "Arrowfly Announces Winners of 2026 Aspect Marketing & Advertising Awards",
-   "link": "https://skillednursingnews.com/2026/12/arrowfly-announces-winners-of-2026-aspect-marketing-advertising-awards/",
-   "source": "Skilled Nursing News",
-   "group": "industry",
-   "published": "2026-12-17T17:15:08Z"
-  },
-  {
-   "title": "In the Pipeline: Benchmark Opens New Jersey Development; Episcopal Church Homes Plans $26M Community",
-   "link": "https://seniorhousingnews.com/2026/12/17/in-the-pipeline-benchmark-opens-new-jersey-development-episcopal-church-homes-plans-26m-community/",
-   "source": "Senior Housing News",
-   "group": "industry",
-   "published": "2026-12-17T22:18:53Z"
-  },
-  {
-   "title": "Intermountain Health’s Approach To Bringing Care Closer To Rural Patients",
-   "link": "https://homehealthcarenews.com/2026/12/intermountain-healths-approach-to-bringing-care-closer-to-rural-patients/",
-   "source": "Home Health Care News",
-   "group": "industry",
-   "published": "2026-12-15T22:07:06Z"
   }
  ],
  "regulatory": [
@@ -240,13 +240,6 @@
    "source": "CMS Newsroom",
    "group": "regulatory",
    "published": "2026-12-17T21:06:07Z"
-  },
-  {
-   "title": "Minnesota Man Pleads Guilty to $3.4 Million Conspiracy to Defraud Medicaid Housing Services Program",
-   "link": "https://www.justice.gov/usao-mn/pr/minnesota-man-pleads-guilty-34-million-conspiracy-defraud-medicaid-housing-services",
-   "source": "U.S. Department of Justice",
-   "group": "regulatory",
-   "published": "2026-12-23T12:00:00Z"
   },
   {
    "title": "Alternative Payment Models Contribute to Lower Use of Nursing Home Care by Medicare Beneficiaries",
@@ -282,13 +275,6 @@
    "source": "Skilled Nursing News",
    "group": "industry",
    "published": "2026-12-16T23:00:00Z"
-  },
-  {
-   "title": "Potential Government Shutdown Puts At-Home Care Providers’ Compliance At Risk",
-   "link": "https://homehealthcarenews.com/2026/12/potential-government-shutdown-puts-at-home-care-providers-compliance-guidance-at-risk/",
-   "source": "Home Health Care News",
-   "group": "industry",
-   "published": "2026-12-11T23:03:28Z"
   },
   {
    "title": "Proposed Settlement Would Require Annual Nursing Home Surveys in State, Faster Complaint Investigations",
