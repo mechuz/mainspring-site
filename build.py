@@ -28,8 +28,8 @@ DOMAIN = "mainspringhcp.com"
 EMAIL = "info@mainspringhcp.com"
 # Phrases FormSubmit drops server-side. Keep in one place; forms use {{blacklist}}.
 BLACKLIST = "seeking employment, job opportunity, my resume, backlinks, seo services, guest post, web design, website design, website redesign, redesign your website, found several errors, errors on your site, pending web, rank on google, first page of google, seo audit, mobile app development, app development, my last email, reminder email, tuesday reminder, follow up on my, bitcoin, crypto, casino, lead generation services, video editing, logo design, virtual assistant services"
-PHONE_FMT = "650-418-2280"
-PHONE_TEL = "+16504182280"
+PHONE_FMT = "(888) 503-6246"
+PHONE_TEL = "+18885036246"
 
 # Google Calendar appointment schedule (Google Workspace -> Calendar -> Appointment
 # schedules -> Share -> "Website embed"). Paste the iframe's src here. Empty =

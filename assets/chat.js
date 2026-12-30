@@ -7,7 +7,7 @@
   var CHAT_ENDPOINT = '';          // e.g. https://chat.mainspringhcp.com/ask — leave empty for the built-in assistant
   var MAIL = ['info', 'mainspringhcp', 'com'].join('\u0000').replace('\u0000', '@').replace('\u0000', '.');
   var FORM = 'https://formsubmit.co/ajax/' + MAIL;
-  var PHONE = '650-418-2280', TEL = 'tel:+16504182280';
+  var PHONE = '(888) 503-6246', TEL = 'tel:+18885036246';
 
   var KB = [
     { k: ['service', 'what do you do', 'help with', 'offer', 'areas'], a: 'Eight areas of work: interim leadership placement, survey remediation, operational & financial restructuring, budgeting & financial analysis, forensic & payroll analysis, due diligence & underwriting, operating systems build-out, and capital projects & renovations. Each is scoped, dated and priced before it begins.', links: [['All services', '/services/']] },
