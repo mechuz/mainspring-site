@@ -525,6 +525,10 @@ def main():
     # assets (favicon.ico also lives at the site root; browsers request /favicon.ico)
     shutil.copytree(ASSETS, PUBLIC / "assets")
     shutil.copy(ASSETS / "favicon.ico", PUBLIC / "favicon.ico")
+    # IndexNow key file at the site root (Bing and other IndexNow engines)
+    for kf in sorted(ROOT.glob("*.txt")):
+        if len(kf.stem) >= 8 and all(ch in "0123456789abcdef-" for ch in kf.stem.lower()):
+            shutil.copy(kf, PUBLIC / kf.name)
 
     # pages
     for f in sorted(CONTENT.glob("*.html")):
